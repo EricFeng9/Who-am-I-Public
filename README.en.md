@@ -56,6 +56,8 @@ The core repository works through GitHub or local files. The agent automatically
 | Google Drive MCP | Store large source files and expose their references in GitHub records |
 | Google Calendar MCP | Synchronize dated affairs, deadlines and personal schedules with Google primary calendar |
 
+The complete large-file archival workflow requires both GitHub MCP and Google Drive MCP to be connected, authenticated and granted the required read/write permissions. Google Calendar MCP works independently.
+
 Use 10 MB per file as the default storage threshold: files up to 10 MB normally belong in documents/ in the private GitHub repository; larger files normally belong in Google Drive. Markdown records and indexes remain in GitHub or the local repository. Keep Drive files private and record their filename, type, size, source, File ID and link in GitHub.
 
 Automatically synchronize affairs with explicit dates and times to the calendar. Use all-day events when only a date is known and one-hour events when only a start time is known. Check for duplicates before creating events and save the event ID or link in the affair record. See AGENTS.md for the full rules.

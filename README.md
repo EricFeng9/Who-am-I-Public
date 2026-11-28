@@ -57,6 +57,8 @@ Agent 将协助完成框架复制、目标仓库初始化、权限确认、个�
 | Google Drive MCP | 保存大型原始文件，并在 GitHub 中维护文件引用 |
 | Google Calendar MCP | 将日期明确的待办、截止日期和个人日程同步至 Google 主日历 |
 
+完整的大文件归档需要 GitHub MCP 与 Google Drive MCP 同时连接、身份验证有效且具备相应读写权限；Google Calendar MCP 独立工作。
+
 原始文件默认以单文件 10 MB 为分界：不超过 10 MB 的文件优先保存在私人 GitHub 仓库的 documents/；超过 10 MB 的文件优先保存在 Google Drive。Markdown 记录和索引始终保存在 GitHub 或本地仓库。Google Drive 文件保持私人访问，GitHub 记录文件名称、类型、大小、来源、File ID 和链接。
 
 日期与时间明确的待办自动同步到日历；只有日期时创建全天事件，只有开始时间时默认持续 1 小时。Agent 会先查询日历、避免重复创建，并将事件 ID 或链接写入事务记录。具体规则见 AGENTS.md。
