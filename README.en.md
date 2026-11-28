@@ -4,7 +4,19 @@
 
 **Agent-first Personal Context Repository**
 
-![Who-am-I architecture](assets/architecture-en.png)
+```mermaid
+flowchart TB
+    U[User] --> A[AI Agent]
+    A <--> G[GitHub MCP or local files]
+    G --> C[Core repository: memory, projects, todo, archive and document index]
+    C --> S[Small source files: 10 MB or less by default]
+    C --> R[Drive links and metadata for large files]
+    A <-->|Auto-discovered when relevant| D[Google Drive MCP]
+    D --> L[Google Drive: large source files]
+    R --> L
+    A <-->|Auto-discovered when relevant| K[Google Calendar MCP]
+    K --> E[Google primary calendar: dated tasks and events]
+```
 
 Who-am-I is a portable framework for keeping personal background, experiences, relationships, decisions, conversations, projects and affairs in a repository you control. Different AI agents can retrieve relevant context on demand and maintain records with authorization.
 
@@ -34,6 +46,22 @@ Read the README at https://github.com/EricFeng9/Who-am-I-Public and follow its d
 7. Verify the entry points, relative links, repository visibility and read access. Test writes only with authorization, using confirmed initialization records. Report the repository address, persistent instructions, completed operations and remaining manual steps.
 
 For manual setup, create a separate private repository, copy the framework files while retaining their structure, verify the remote and push. Alternatively use a local-only copy. A public fork is suitable for contributing generic framework changes.
+## Optional MCP integrations
+
+The core repository works through GitHub or local files. The agent automatically discovers relevant MCP tools available in the current session and uses them when they are connected, authenticated, sufficiently authorized and not prohibited by an applicable user instruction. No separate feature toggle is required. Google Drive and Google Calendar are independent integrations.
+
+| Capability | Purpose |
+| --- | --- |
+| GitHub MCP or local file access | Maintain the core repository, Markdown records and small source files |
+| Google Drive MCP | Store large source files and expose their references in GitHub records |
+| Google Calendar MCP | Synchronize dated affairs, deadlines and personal schedules with Google primary calendar |
+
+Use 10 MB per file as the default storage threshold: files up to 10 MB normally belong in documents/ in the private GitHub repository; larger files normally belong in Google Drive. Markdown records and indexes remain in GitHub or the local repository. Keep Drive files private and record their filename, type, size, source, File ID and link in GitHub.
+
+Automatically synchronize affairs with explicit dates and times to the calendar. Use all-day events when only a date is known and one-hour events when only a start time is known. Check for duplicates before creating events and save the event ID or link in the affair record. See AGENTS.md for the full rules.
+
+Users may prohibit an MCP for the current task. Add a lasting prohibition to AGENTS.md only when the user explicitly requests it. If an MCP is disconnected, unauthenticated or lacks permissions, explain the limitation and continue unrelated work.
+
 
 ## Cross-platform persistent instructions
 
