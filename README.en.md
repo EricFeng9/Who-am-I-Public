@@ -46,7 +46,13 @@ Read the README at https://github.com/EricFeng9/Who-am-I-Public and follow its d
 7. Verify the entry points, relative links, repository visibility and read access. Test writes only with authorization, using confirmed initialization records. Report the repository address, persistent instructions, completed operations and remaining manual steps.
 
 For manual setup, create a separate private repository, copy the framework files while retaining their structure, verify the remote and push. Alternatively use a local-only copy. A public fork is suitable for contributing generic framework changes.
-## Optional MCP integrations
+## Default-enabled features and daily journals
+
+All core features and integrations are enabled by default whenever their prerequisites, owner authorization and platform permissions are satisfied. No per-feature activation is needed. Users may disable a feature for the current task or explicitly request a lasting restriction in AGENTS.md. Privacy confirmation rules remain in effect.
+
+During ordinary interactions, agents proactively record everyday events, interests, reflections, feelings and personally meaningful conversation content, including short-term or commemorative information. Keep one Markdown file per day at `memory/journal/YYYY/MM/YYYY-MM-DD.md`, with natural-language sections as needed; skip empty days. Maintain significant discussions, long-term preferences, decisions and affairs in their authoritative records, and link to them from journals while preserving unique historical expressions. Retrieve journals on demand for daily, monthly or thematic reflection. Recording depends on the current agent's access and write permissions.
+
+## MCP integrations
 
 The core repository works through GitHub or local files. The agent automatically discovers relevant MCP tools available in the current session and uses them when they are connected, authenticated, sufficiently authorized and not prohibited by an applicable user instruction. No separate feature toggle is required. Google Drive and Google Calendar are independent integrations.
 
@@ -62,7 +68,7 @@ Use 10 MB per file as the default storage threshold: files up to 10 MB normally 
 
 Automatically synchronize affairs with explicit dates and times to the calendar. Use all-day events when only a date is known and one-hour events when only a start time is known. Check for duplicates before creating events and save the event ID or link in the affair record. See AGENTS.md for the full rules.
 
-Users may prohibit an MCP for the current task. Add a lasting prohibition to AGENTS.md only when the user explicitly requests it. If an MCP is disconnected, unauthenticated or lacks permissions, explain the limitation and continue unrelated work.
+MCP integrations follow the shared temporary and lasting feature-disable rules. If an MCP is disconnected, unauthenticated or lacks permissions, explain the limitation and continue unrelated work.
 
 
 ## Cross-platform persistent instructions
@@ -74,7 +80,7 @@ My personal context, long-term memory and personal affairs are stored in YOUR_GI
 
 For requests involving my circumstances, experiences, projects, plans, relationships, decisions or other personal affairs, read the repository's AGENTS.md and retrieve relevant context on demand through INDEX.md.
 
-Proactively identify information worth retaining, update and organize the repository within my authorization, and follow up unfinished affairs in todo/ at appropriate times. Ground personal context in sourced records and my latest confirmations, follow privacy rules and verify saved changes.
+Proactively record long-term personal information and everyday information covered by the journal rules, maintain the repository within my authorization, use all eligible features by default unless I explicitly disable them, and follow up unfinished affairs in todo/ at appropriate times. Ground personal context in sourced records and my latest confirmations, follow privacy rules and verify saved changes.
 
 General questions do not require access to personal records. If access is unavailable, explain the limitation. Do not guess personal facts or claim that unsaved information has been recorded.
 ```
@@ -126,4 +132,4 @@ Keep personal records in a private repository or controlled local storage. Follo
 
 ## Framework updates and migration
 
-Ask the agent to read the latest public README and AGENTS.md, compare the generic structure and rules, and migrate applicable improvements without overwriting personal records, permissions, time zone or custom rules. Consolidate older task, completion, verification and event records into individual affairs; keep unresolved ones in todo/ and archive verified outcomes. Place daily journals in memory/journal/. Verify source files and links before removing superseded entries. Use the same repository or synchronized local copies across platforms.
+Ask the agent to read the latest public README and AGENTS.md, compare the generic structure and rules, and migrate applicable improvements without overwriting personal records, permissions, time zone or custom rules. Consolidate older task, completion, verification and event records into individual affairs; keep unresolved ones in todo/ and archive verified outcomes. Organize daily journals at `memory/journal/YYYY/MM/YYYY-MM-DD.md` and update affected references during migration. Verify source files and links before removing superseded entries. Use the same repository or synchronized local copies across platforms.

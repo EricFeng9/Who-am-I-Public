@@ -7,4 +7,4 @@
 | 人生与工作经历 | [experiences/](experiences/INDEX.md) |
 | 重大决定及考虑因素 | [decisions/](decisions/INDEX.md) |
 | AI 对话 | [conversations/](conversations/INDEX.md) |
-| 日常经历、想法与感受 | [journal/](journal/INDEX.md) |
+| 日常经历、生活琐事、想法、感受及有个人意义的聊天内容 | [journal/](journal/INDEX.md) |
