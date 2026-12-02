@@ -69,7 +69,13 @@ One daily Markdown file at `journal/YYYY/MM/YYYY-MM-DD.md` preserves original re
 
 ## MCP and attachments
 
-GitHub or local files provide the core. Discover authorized MCP connections and verify permissions. Google Drive and calendar MCP are independent. By default, original attachments no larger than 10 MB are stored in the private repository; larger attachments go to private Google Drive. Canonical records retain file metadata and references. Verify uploads and privacy.
+GitHub or local files provide the core. Discover authorized MCP connections and verify permissions. Google Drive and calendar MCP are independent.
+
+**Original attachment archiving is enabled by default.** When user-provided images, screenshots, PDFs, Word documents or other files support a personal record, archive their originals as part of updating the event or journal, without requiring a separate request. Record text-only information as text; do not search for original materials the user has not provided. Respect explicit feature restrictions and privacy confirmation requirements.
+
+By default, files no larger than 10 MB go to the private repository's `documents/` directory; larger files go to private Google Drive. If binary writes to GitHub are unavailable, an authorized private Drive may also hold smaller files. The owning event's `attachments` list records source, file metadata, storage location and accessible references. Remote records must use verified repository-relative paths or private Drive links accessible across authorized devices; device-only paths and temporary session links are not archived references.
+
+Each attachment has an independent archive status (pending, verified, failed, awaiting_confirmation). Read back and verify saved originals, metadata, access permissions and references; check completeness and disclose unfinished archiving. Task completion is independent of attachment status. See [AGENTS.md](AGENTS.md) for the full workflow.
 
 ## Persistent cross-platform instruction
 
@@ -79,6 +85,7 @@ Replace YOUR_GITHUB_OWNER/YOUR_PRIVATE_REPOSITORY with your actual private repos
 My personal context, long-term memory and tasks are stored in the private GitHub repository YOUR_GITHUB_OWNER/YOUR_PRIVATE_REPOSITORY or its local copy.
 For personal requests, read the root AGENTS.md and retrieve relevant event records and journal entries through INDEX.md.
 Within my authorization, maintain and verify records and follow up on open events linked from indexes/todo.md. Use Todo, Done and their canonical events as the only authoritative source for managed tasks and schedules. Use only my explicitly designated primary calendar MCP for reminders. If none is designated at first use, prompt me to choose one; do not enable reminders until confirmed.
+Automatically archive user-provided originals relevant to personal records, register accessible references and verify them. Record text-only information as text without searching for additional originals. Disclose incomplete archiving.
 Do not access personal records for general questions. Respect privacy and my explicit feature restrictions. Disclose missing access, unverified information and incomplete synchronization.
 ```
 
