@@ -1,3 +1,5 @@
 # Done / 已完结事务
 
-<!-- 仅引用 status 为 completed、cancelled 或 terminated 的元事件。 -->
+按元事件的实际完结年份组织。每个受跟踪的已完结事务仅在一个年度索引中引用；状态与时间由对应元事件维护。
+
+<!-- 存在已完结事务时创建 done/YYYY.md，并在此添加年份链接。完结年份未知时可暂用 done/undated.md。 -->

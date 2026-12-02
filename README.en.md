@@ -43,7 +43,7 @@ Read the README at https://github.com/EricFeng9/Who-am-I-Public and follow the d
 | [journal/](journal/) | Daily personal reflections and event references |
 | [indexes/](indexes/) and [INDEX.md](INDEX.md) | Navigation, topic indexes, Todo and Done |
 | [documents/](documents/) | Original attachments |
-| [AGENTS.md](AGENTS.md) | Agent operations, privacy and synchronization rules |
+| [AGENTS.md](AGENTS.md) and [rules/](rules/) | Core instructions and modular functional rules |
 
 Each event has one canonical Markdown record, a stable ID and a stable path. Other events, journals and indexes reference it. Indexes contain names, keywords and links only, with no independent state, progress, dates or reminder data.
 
@@ -51,7 +51,9 @@ Each event has one canonical Markdown record, a stable ID and a stable path. Oth
 
 The Todo index references pending, scheduled, in_progress, waiting and recurring events; Done references completed, cancelled and terminated events. Each tracked event belongs to exactly one index. An event remains open while awaiting a final result. Change its status and index membership without moving the event file.
 
-YAML frontmatter records id, type, status where applicable, schedule and calendar bindings. The body contains context, sources, progress, results and links. See AGENTS.md for the schema and invariants.
+YAML frontmatter records id, type, status, schedule, calendar and attachments as applicable. Agents determine the body structure and may link independent events. See the [functional rules](rules/) for field definitions.
+
+[Todo](indexes/todo.md) contains open events. [Done](indexes/done.md) is a year navigation index; `indexes/done/YYYY.md` references events closed in that year. Agents retrieve relevant context using indexes, event references and available search tools.
 
 For schedule or task queries, Todo, Done and their referenced events are the sole authoritative sources. A calendar can be consulted for synchronization verification and external conflicts. External events are incorporated only with the user's authorization.
 
@@ -75,7 +77,7 @@ GitHub or local files provide the core. Discover authorized MCP connections and 
 
 By default, files no larger than 10 MB go to the private repository's `documents/` directory; larger files go to private Google Drive. If binary writes to GitHub are unavailable, an authorized private Drive may also hold smaller files. The owning event's `attachments` list records source, file metadata, storage location and accessible references. Remote records must use verified repository-relative paths or private Drive links accessible across authorized devices; device-only paths and temporary session links are not archived references.
 
-Each attachment has an independent archive status (pending, verified, failed, awaiting_confirmation). Read back and verify saved originals, metadata, access permissions and references; check completeness and disclose unfinished archiving. Task completion is independent of attachment status. See [AGENTS.md](AGENTS.md) for the full workflow.
+Each attachment has an independent archive status (pending, verified, failed, awaiting_confirmation). Read back and verify saved originals, metadata, access permissions and references; check completeness and disclose unfinished archiving. Task completion is independent of attachment status. See the [attachment rules](rules/attachments.md) for the full workflow.
 
 ## Persistent cross-platform instruction
 
@@ -83,7 +85,7 @@ Replace YOUR_GITHUB_OWNER/YOUR_PRIVATE_REPOSITORY with your actual private repos
 
 ```text
 My personal context, long-term memory and tasks are stored in the private GitHub repository YOUR_GITHUB_OWNER/YOUR_PRIVATE_REPOSITORY or its local copy.
-For personal requests, read the root AGENTS.md and retrieve relevant event records and journal entries through INDEX.md.
+For personal requests, read the root AGENTS.md, consult applicable functional rules, and retrieve relevant context through INDEX.md as needed.
 Within my authorization, maintain and verify records and follow up on open events linked from indexes/todo.md. Use Todo, Done and their canonical events as the only authoritative source for managed tasks and schedules. Use only my explicitly designated primary calendar MCP for reminders. If none is designated at first use, prompt me to choose one; do not enable reminders until confirmed.
 Automatically archive user-provided originals relevant to personal records, register accessible references and verify them. Record text-only information as text without searching for additional originals. Disclose incomplete archiving.
 Do not access personal records for general questions. Respect privacy and my explicit feature restrictions. Disclose missing access, unverified information and incomplete synchronization.
@@ -93,8 +95,8 @@ GitHub-connected platforms may use the private repository; local agents can use 
 
 ## Upgrading and migration
 
-Read the latest public framework and inspect the private repository's current version. Preserve personal information, original attachments, authorizations and custom rules. Identify one canonical event and stable path for each existing record; consolidate duplicated authoritative facts, build mutually exclusive Todo and Done indexes, migrate journals and topic indexes, and update links. Verify IDs, state, references, attachment contents and privacy before retiring obsolete entry points. Reuse calendar bindings. If no primary reminder calendar was explicitly designated, ask the user before enabling reminders. Migrate active agent reminders only after the equivalent primary calendar notification is verified; disable the original. Report inaccessible reminders, unverified records and incomplete synchronization. Never overwrite personal data with empty templates.
+Read the latest public framework and inspect the private repository's current version. Preserve personal information, original attachments, authorizations and custom rules. Identify one canonical event and stable path for each existing record; consolidate duplicated authoritative facts, build mutually exclusive Todo and Done indexes, group completed-event references by actual closing year without changing event paths, migrate journals and topic indexes, and update links. Organize framework rules by function while retaining personal custom rules and authorizations. Verify IDs, state, references, attachment contents and privacy before retiring obsolete entry points. Reuse calendar bindings. If no primary reminder calendar was explicitly designated, ask the user before enabling reminders. Migrate active agent reminders only after the equivalent primary calendar notification is verified; disable the original. Report inaccessible reminders, unverified records and incomplete synchronization. Never overwrite personal data with empty templates.
 
 ## Privacy
 
-Keep personal records in a user-controlled private repository or directory. Follow the additional confirmation rules in AGENTS.md for credentials, identity documents, payment information, precise home addresses and protected information about other people. Public templates contain no private data. Git history and copies may retain historical data. Temporary validation artifacts belong in the ignored .local/ directory.
+Keep personal records in a user-controlled private repository or directory. Follow the additional confirmation rules in [the privacy rules](rules/privacy.md) for credentials, identity documents, payment information, precise home addresses and protected information about other people. Public templates contain no private data. Git history and copies may retain historical data. Temporary validation artifacts belong in the ignored .local/ directory.
