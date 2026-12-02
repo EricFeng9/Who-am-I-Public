@@ -2,134 +2,92 @@
 
 [简体中文](README.md) | **English**
 
-**Agent-first Personal Context Repository**
+**Agent-first Personal Context Repository** — a blank public framework for user-controlled personal context.
 
 ```mermaid
-flowchart TB
-    U[User] --> A[AI Agent]
-    A <--> G[GitHub MCP or local files]
-    G --> C[Core repository: memory, projects, todo, archive and document index]
-    C --> S[Small source files: 10 MB or less by default]
-    C --> R[Drive links and metadata for large files]
-    A <-->|Auto-discovered when relevant| D[Google Drive MCP]
-    D --> L[Google Drive: large source files]
-    R --> L
-    A <-->|Auto-discovered when relevant| K[Google Calendar MCP]
-    K --> E[Google primary calendar: dated tasks and events]
+flowchart TD
+    U[User] --> A[Any authorized AI agent]
+    A <--> E[events/ canonical event records]
+    E --- I[Topic indexes, Todo, Done]
+    J[journal/ daily entries] --> E
+    E --- F[Original attachments or Drive references]
+    A -->|Authorized calendar MCP| C[Designated primary reminder calendar]
+    E --> C
+    C --> N[Calendar entries and reminders]
+    C -->|Read back and verify| A
 ```
 
-Who-am-I is a portable framework for keeping personal background, experiences, relationships, decisions, conversations, projects and affairs in a repository you control. Different AI agents can retrieve relevant context on demand and maintain records with authorization.
-
-- **Agent-first:** designed for agents to retrieve, understand and maintain context.
-- **Portable:** works with ordinary files, relative links and Git or local storage.
-- **Zero runtime dependencies:** no database, embeddings, MCP server or background service required.
-- **Single source of truth:** maintain one authoritative record and link to it.
-- **On-demand retrieval:** stop reading once sufficient context has been obtained.
-- **User control:** access, writing, privacy and history remain under the owner's control.
+Use ordinary Markdown, relative links and Git. Agents retrieve relevant context and maintain records within the user's authorization. No database, embeddings, dedicated runtime or background service is required.
 
 ## One-prompt deployment
 
-Send this prompt to an AI agent with GitHub or file-management capabilities:
+Send this instruction to an agent with GitHub or local file access:
 
 ```text
-Read the README at https://github.com/EricFeng9/Who-am-I-Public and follow its deployment procedure to create and configure my own private personal context repository. Execute authorized steps automatically where possible, guide me through any required manual actions or permissions, and provide the persistent instructions for using the repository with any AI agent.
+Read the README at https://github.com/EricFeng9/Who-am-I-Public and follow the deployment procedure to create and configure my own independent private personal context repository. Carry out authorized steps, guide me through required permissions, prompt me to designate one primary reminder calendar on first use, and provide the persistent cross-platform instruction.
 ```
 
 ## Deployment procedure
 
-1. Read this README, [AGENTS.md](AGENTS.md) and [INDEX.md](INDEX.md). Obtain the blank public framework only.
-2. Confirm the destination account, repository name and local path as applicable. Prefer an independent private repository named `Who-am-I`, or controlled local storage. Inspect existing files before reusing a repository.
-3. Copy the blank framework into the independent private repository. Use GitHub's template feature if available, or download/clone the public files and commit them to a new private repository. Guide the user through any steps the agent cannot perform.
-4. Verify the destination account, remote, permissions and visibility before storing personal data. Public forks remain public; use them only for framework contributions. Never request passwords or access tokens in chat. Pause personal writes until private storage is verified.
-5. With authorization, initialize language, time zone, basic background and memory preferences in `profile.md` and relevant records. Allow the user to skip questions. Import private sources only with explicit authorization.
-6. Configure the actual repository address or local path in the persistent instructions below. Assist with platform-specific permissions and configuration.
-7. Verify the entry points, relative links, repository visibility and read access. Test writes only with authorization, using confirmed initialization records. Report the repository address, persistent instructions, completed operations and remaining manual steps.
+1. Read this README, AGENTS.md and INDEX.md; confirm the destination account, repository name and local path. Create an independent private repository or controlled local directory from the blank framework using a template if available or by copying a downloaded/ cloned framework. Public forks are for framework contributions only. Verify permissions, destination remote and visibility before writing personal information.
+2. Grant each agent the required repository access and have it read [AGENTS.md](AGENTS.md).
+3. Confirm language, time zone, basic background and maintenance preferences with the user; fill [profile](events/profile.md) only with authorized information. Use [INDEX.md](INDEX.md) to organize records supplied or authorized by the user. Optional fields may remain empty.
+4. On first use, explicitly designate one primary reminder calendar (provider, account and stable calendar ID). Save the choice in [calendar settings](events/personal/calendar-settings.md) and verify connection and permissions. If no calendar has been designated, prompt the user to choose one; reminders remain disabled until confirmed. Other repository functions remain available.
+5. Configure the persistent instruction below. Verify repository access, relative links, writing authorization, visibility and any authorized writes. Deliver the repository address, configured instruction and remaining manual steps. Eligible, authorized features are enabled by default; the user may disable them temporarily or permanently.
 
-For manual setup, create a separate private repository, copy the framework files while retaining their structure, verify the remote and push. Alternatively use a local-only copy. A public fork is suitable for contributing generic framework changes.
-## Default-enabled features and daily journals
+## Information model
 
-All core features and integrations are enabled by default whenever their prerequisites, owner authorization and platform permissions are satisfied. No per-feature activation is needed. Users may disable a feature for the current task or explicitly request a lasting restriction in AGENTS.md. Privacy confirmation rules remain in effect.
-
-During ordinary interactions, agents proactively record everyday events, interests, reflections, feelings and personally meaningful conversation content, including short-term or commemorative information. Keep one Markdown file per day at `memory/journal/YYYY/MM/YYYY-MM-DD.md`, with natural-language sections as needed; skip empty days. Maintain significant discussions, long-term preferences, decisions and affairs in their authoritative records, and link to them from journals while preserving unique historical expressions. Retrieve journals on demand for daily, monthly or thematic reflection. Recording depends on the current agent's access and write permissions.
-
-## MCP integrations
-
-The core repository works through GitHub or local files. The agent automatically discovers relevant MCP tools available in the current session and uses them when they are connected, authenticated, sufficiently authorized and not prohibited by an applicable user instruction. No separate feature toggle is required. Google Drive and Google Calendar are independent integrations.
-
-| Capability | Purpose |
+| Location | Responsibility |
 | --- | --- |
-| GitHub MCP or local file access | Maintain the core repository, Markdown records and small source files |
-| Google Drive MCP | Store large source files and expose their references in GitHub records |
-| Google Calendar MCP | Synchronize dated affairs, deadlines and personal schedules with Google primary calendar |
+| [events/](events/) | Canonical records for facts, identity, people, projects, experiences, decisions, knowledge and tasks |
+| [journal/](journal/) | Daily personal reflections and event references |
+| [indexes/](indexes/) and [INDEX.md](INDEX.md) | Navigation, topic indexes, Todo and Done |
+| [documents/](documents/) | Original attachments |
+| [AGENTS.md](AGENTS.md) | Agent operations, privacy and synchronization rules |
 
-The complete large-file archival workflow requires both GitHub MCP and Google Drive MCP to be connected, authenticated and granted the required read/write permissions. Google Calendar MCP works independently.
+Each event has one canonical Markdown record, a stable ID and a stable path. Other events, journals and indexes reference it. Indexes contain names, keywords and links only, with no independent state, progress, dates or reminder data.
 
-Use 10 MB per file as the default storage threshold: files up to 10 MB normally belong in documents/ in the private GitHub repository; larger files normally belong in Google Drive. Markdown records and indexes remain in GitHub or the local repository. Keep Drive files private and record their filename, type, size, source, File ID and link in GitHub.
+## Tasks and schedules
 
-Automatically synchronize affairs with explicit dates and times to the calendar. Use all-day events when only a date is known and one-hour events when only a start time is known. Check for duplicates before creating events and save the event ID or link in the affair record. See AGENTS.md for the full rules.
+The Todo index references pending, scheduled, in_progress, waiting and recurring events; Done references completed, cancelled and terminated events. Each tracked event belongs to exactly one index. An event remains open while awaiting a final result. Change its status and index membership without moving the event file.
 
-MCP integrations follow the shared temporary and lasting feature-disable rules. If an MCP is disconnected, unauthenticated or lacks permissions, explain the limitation and continue unrelated work.
+YAML frontmatter records id, type, status where applicable, schedule and calendar bindings. The body contains context, sources, progress, results and links. See AGENTS.md for the schema and invariants.
 
+For schedule or task queries, Todo, Done and their referenced events are the sole authoritative sources. A calendar can be consulted for synchronization verification and external conflicts. External events are incorporated only with the user's authorization.
 
-## Cross-platform persistent instructions
+## Journal
 
-Copy the following into your AI platform's custom instructions or personal rules. Use the actual repository address or local path and grant the necessary access.
+One daily Markdown file at `journal/YYYY/MM/YYYY-MM-DD.md` preserves original reflections and meaningful daily interactions. Link to existing canonical events. New tasks discovered in a journal require a canonical event before scheduling. Agents follow up on open results during authorized interactions.
+
+## Calendar and reminders
+
+- The user explicitly selects one primary reminder calendar. Additional calendars may be used for authorized display and conflict checking; only the primary sends a given reminder.
+- Synchronize dated events via authorized calendar MCP. Activities can block time; deadlines and reminders are non-blocking. Retain time zones, recurring rules and exceptions.
+- Update existing event bindings rather than creating duplicates. Close future reminders when the task completes or is cancelled. Record pending, synced or failed synchronization independently of task status; verify by reading back.
+- Agent-native automations, scheduled tasks, cron and harness reminders must not manage Who-am-I reminders. If the designated calendar or its permissions are unavailable, preserve the intended reminder in its event and disclose the limitation.
+- Ordinary calendar notifications cannot execute an agent or evaluate conditions. Remind the user to check and follow up during later interactions.
+
+## MCP and attachments
+
+GitHub or local files provide the core. Discover authorized MCP connections and verify permissions. Google Drive and calendar MCP are independent. By default, original attachments no larger than 10 MB are stored in the private repository; larger attachments go to private Google Drive. Canonical records retain file metadata and references. Verify uploads and privacy.
+
+## Persistent cross-platform instruction
+
+Replace YOUR_GITHUB_OWNER/YOUR_PRIVATE_REPOSITORY with your actual private repository or local path.
 
 ```text
-My personal context, long-term memory and personal affairs are stored in YOUR_GITHUB_OWNER/YOUR_PRIVATE_REPOSITORY, which may also have a local copy.
-
-For requests involving my circumstances, experiences, projects, plans, relationships, decisions or other personal affairs, read the repository's AGENTS.md and retrieve relevant context on demand through INDEX.md.
-
-Proactively record long-term personal information and everyday information covered by the journal rules, maintain the repository within my authorization, use all eligible features by default unless I explicitly disable them, and follow up unfinished affairs in todo/ at appropriate times. Ground personal context in sourced records and my latest confirmations, follow privacy rules and verify saved changes.
-
-General questions do not require access to personal records. If access is unavailable, explain the limitation. Do not guess personal facts or claim that unsaved information has been recorded.
+My personal context, long-term memory and tasks are stored in the private GitHub repository YOUR_GITHUB_OWNER/YOUR_PRIVATE_REPOSITORY or its local copy.
+For personal requests, read the root AGENTS.md and retrieve relevant event records and journal entries through INDEX.md.
+Within my authorization, maintain and verify records and follow up on open events linked from indexes/todo.md. Use Todo, Done and their canonical events as the only authoritative source for managed tasks and schedules. Use only my explicitly designated primary calendar MCP for reminders. If none is designated at first use, prompt me to choose one; do not enable reminders until confirmed.
+Do not access personal records for general questions. Respect privacy and my explicit feature restrictions. Disclose missing access, unverified information and incomplete synchronization.
 ```
 
-| Environment | Setup |
-| --- | --- |
-| ChatGPT or other AI with GitHub access | Connect GitHub, authorize the private repository and configure the instructions |
-| Codex, Claude Code, Cursor, Gemini CLI, Antigravity | Provide the local repository path and configure the supported personal rules or session instructions |
-| Attachment-only AI | Provide AGENTS.md, INDEX.md and relevant records; save changes through an authorized agent or manually |
+GitHub-connected platforms may use the private repository; local agents can use its local directory. Actual capabilities depend on each platform and authorization.
 
-Instructions alone do not grant access. Actual retrieval, automatic loading and writing depend on each platform's capabilities and permissions.
+## Upgrading and migration
 
-## Architecture and repository layout
+Read the latest public framework and inspect the private repository's current version. Preserve personal information, original attachments, authorizations and custom rules. Identify one canonical event and stable path for each existing record; consolidate duplicated authoritative facts, build mutually exclusive Todo and Done indexes, migrate journals and topic indexes, and update links. Verify IDs, state, references, attachment contents and privacy before retiring obsolete entry points. Reuse calendar bindings. If no primary reminder calendar was explicitly designated, ask the user before enabling reminders. Migrate active agent reminders only after the equivalent primary calendar notification is verified; disable the original. Report inaccessible reminders, unverified records and incomplete synchronization. Never overwrite personal data with empty templates.
 
-| Path | Purpose |
-| --- | --- |
-| [README.md](README.md) / [README.en.md](README.en.md) | Human-facing documentation and setup |
-| [AGENTS.md](AGENTS.md) | Agent operating rules, privacy and synchronization |
-| [INDEX.md](INDEX.md) | Global navigation |
-| [profile.md](profile.md) | Core identity and background |
-| [memory/personal/](memory/personal/INDEX.md) | Habits, values, goals and preferences |
-| [memory/people/](memory/people/INDEX.md) | People and relationships |
-| [memory/experiences/](memory/experiences/INDEX.md) | Education, research, work and life experiences |
-| [memory/decisions/](memory/decisions/INDEX.md) | Decisions and rationale |
-| [memory/conversations/](memory/conversations/INDEX.md) | Significant conversations |
-| [memory/journal/](memory/journal/INDEX.md) | Daily experiences and reflections |
-| [projects/](projects/INDEX.md) | Long-term projects and related affairs |
-| [todo/](todo/INDEX.md) | All unfinished affairs |
-| [archive/](archive/INDEX.md) | Closed or explicitly terminated affairs |
-| [documents/](documents/INDEX.md) | Original source materials |
+## Privacy
 
-Each fact, decision or affair has a single authoritative record. Indexes contain navigation, and related records link to that source. As the repository grows, organize records by topic or date and read only what the current request requires.
-
-## Affair lifecycle and proactive follow-up
-
-Maintain one Markdown file per affair. Keep it in `todo/` while work or an outcome remains pending. For example, submitting a competition entry completes an action, but the affair remains open until its result is known. When discussing a related topic or reviewing upcoming tasks, the agent checks relevant open affairs and follows up at an appropriate time. Prefer authorized reliable sources, then ask the owner if necessary.
-
-Record expected result dates and recent checks when useful, to avoid repeated questions. Once the final outcome or explicit termination is verified and recorded, move the same file to `archive/` and update its references. Reopen an affair by moving it back to `todo/`. Recurring commitments also stay in `todo/` while active.
-
-The repository requires no background process. Scheduled notifications depend on the capabilities and permissions of the AI platform.
-
-## Everyday use
-
-Ask your agent to review upcoming tasks, advise on a career decision using your background, record a project outcome, or recall the rationale for a past decision. The agent reads the rules and indexes, retrieves relevant records, and updates authoritative files within your authorization.
-
-## Privacy and data control
-
-Keep personal records in a private repository or controlled local storage. Follow [AGENTS.md](AGENTS.md) for additional confirmation before saving sensitive information, including credentials, identity documents, financial details and precise residential addresses. Limit access and retain secure backups. Git history, other copies and connected services may retain information removed from current files. Keep public contributions free of personal records, attachments and private Git history. Store temporary local artifacts in the ignored `.local/` directory.
-
-## Framework updates and migration
-
-Ask the agent to read the latest public README and AGENTS.md, compare the generic structure and rules, and migrate applicable improvements without overwriting personal records, permissions, time zone or custom rules. Consolidate older task, completion, verification and event records into individual affairs; keep unresolved ones in todo/ and archive verified outcomes. Organize daily journals at `memory/journal/YYYY/MM/YYYY-MM-DD.md` and update affected references during migration. Verify source files and links before removing superseded entries. Use the same repository or synchronized local copies across platforms.
+Keep personal records in a user-controlled private repository or directory. Follow the additional confirmation rules in AGENTS.md for credentials, identity documents, payment information, precise home addresses and protected information about other people. Public templates contain no private data. Git history and copies may retain historical data. Temporary validation artifacts belong in the ignored .local/ directory.
