@@ -9,4 +9,4 @@
 | 已完结事务 | [Done](indexes/done.md) |
 | 日记 | [日记索引](indexes/journal.md) |
 | 原始资料 | [资料元事件](events/documents.md) |
-| 主提醒日历 | [日历设置](events/personal/calendar-settings.md) |
+| 主日历 | [日历设置](events/personal/calendar-settings.md) |
