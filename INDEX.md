@@ -1,12 +1,26 @@
-# 个人上下文索引
+# 按问题查找个人记录
 
-| 主题 | 入口 |
-| --- | --- |
-| 核心身份 | [个人资料](events/profile.md) |
-| 个人知识、人物、经历及讨论 | [个人知识索引](indexes/memory.md) |
-| 项目 | [项目索引](indexes/projects.md) |
-| 未完结事务 | [Todo](indexes/todo.md) |
-| 已完结事务 | [Done](indexes/done.md) |
-| 日记 | [日记索引](indexes/journal.md) |
-| 原始资料 | [资料元事件](events/documents.md) |
-| 主日历 | [日历设置](events/personal/calendar-settings.md) |
+先确认这是本人指定的私人库。按下表选入口，沿相对链接核对 `events/` 中对应的原始记录（元事件）。索引提供线索，当前事实、状态、日期和结果以原文为准。
+
+| 想了解什么 | 从这里开始 | 如何核对 |
+| --- | --- | --- |
+| 我是谁、住在哪、教育与工作背景 | [个人档案](events/profile.md) | 读相关段落和必要的关联记录 |
+| 个人偏好、习惯、兴趣、宠物 | [个人索引](indexes/personal.md) | 核对适用范围和最新确认 |
+| 家人、朋友、导师、同事 | [人物](indexes/people.md) | 区分同名人物及关系 |
+| 学习、工作、出行、生活经历 | [经历](indexes/experiences.md) | 核对时间、地点及来源 |
+| 我的决定、想法后来怎么变了 | [决定](indexes/decisions.md) | 区分当时的想法和已确认决定 |
+| 之前讨论过什么 | [重要对话](indexes/conversations.md) | 读相关主题及关联记录 |
+| 项目与进展 | [项目](indexes/projects.md) | 按需追到具体事务 |
+| 待办、还在跟进哪些结果 | [Todo](indexes/todo.md) | 查原文的 `status`，等待结果看 `waiting` |
+| 某天有哪些安排、一次性提醒 | [经历](indexes/experiences.md) 与 [Todo](indexes/todo.md) | 按日期核对相关原文的 `schedule`，包括只记录、未加入待办的安排 |
+| 已完成、取消或终止的事项 | [Done](indexes/done.md) | 按完结年份查原记录 |
+| 某天做过什么、感受或灵感 | [日记](indexes/journal.md) | 按日期读日记，再查关联事件 |
+| 文件及附件 | [原件入口](events/documents.md) | 在所属元事件核对 `attachments` |
+| 主日历与同步 | [日历设置](events/personal/calendar-settings.md) | 分开核对用户选择、权限和具体事件绑定 |
+
+## 查找顺序
+
+1. 已知原文位置可直接读最新版。跨领域问题只组合相关入口，可并行查找。主题不明确时可从[个人知识目录](indexes/memory.md)选择。
+2. 信息不足时先查相邻索引和关联事件，再在相关目录按别名、近义词或日期检索。没有搜索工具就按目录和链接读取。不要默认拼接整库、演示或操作文档。
+3. 回答“没有记录”前换一种路径复核。例如问“还在等什么”也可能是未要求跟进的近况，可补查经历和近日日记。不要因此新增待办。
+4. 有充分证据就停止。遇到冲突、缺失或无权读取，说明已核实的部分和具体缺口，必要时问本人。
