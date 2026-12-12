@@ -4,13 +4,104 @@
 <h1 align="center">Who-am-I</h1>
 <p align="center"><strong>One identity. Any agent.</strong><br><a href="README.md">简体中文</a> · English</p>
 
-## Switch assistants without starting over
+## What is Who-am-I?
 
-Who-am-I is a template for a personal memory library you control. Keep the stories you've shared, decisions you've made and things you're waiting on in files you can open and edit. Give another assistant access to the same files and pick up where you left off.
+**Switch assistants without introducing yourself again.** Who-am-I is a template for a private folder of notes about you. Your AI can keep track of your experiences, preferences and plans there. You can open the files, correct them yourself and let another AI read the same notes.
 
-[Get started](#get-started) · [5 core features](#core-features) · [5 optional integrations](#optional-integrations) · [How it works](#how-it-works) · [Check and update](#check-and-update)
+There's no Who-am-I app to install. Start with an assistant that can read and write your files. You choose who gets access, what to follow up on and when to say “Don't save this.”
 
-**5 ways to connect** · In the author's setups　✅ Available　⚙️ Setup needed　❌ Unavailable on this path
+[See it in action](#see-it-in-action) · [Get started](#get-started) · [5 assistant setups](#which-assistants-work) · [5 everyday uses](#everyday-uses) · [5 optional connections](#optional-connections) · [How it works](#how-it-works)
+
+## See it in action
+
+### Does another assistant know my cat's name?
+
+Tell Antigravity that you named your orange kitten Niangao. Give Codex access to the same notes and ask in a new chat, “What's my cat's name again?”
+
+![Antigravity saves the name Niangao. Codex answers with the same name in a new chat.](assets/demos/en/01-cat.gif)
+
+### Get advice without repeating your background
+
+You told Codex you're a third-year computer science student working on computer vision and planning to apply for a PhD abroad. Ask Antigravity how to spend next summer. It uses that background to suggest a research placement.
+
+![Antigravity recommends a summer research placement based on the student's field and plans for a PhD abroad.](assets/demos/en/02-summer.gif)
+
+### Just a note, or something to follow up on?
+
+Tell your assistant you're waiting to hear back about an internship. It saves the news and asks whether to track it. Say “Track it for me” and it adds the application to your to-do list.
+
+![Both chats save the news. The first asks about tracking. The second adds a to-do after an explicit request.](assets/demos/en/03-internship.gif)
+
+### Correct a detail yourself
+
+Change your city from Beijing to Shanghai in your profile. Ask the same question about places to visit this weekend. The recommendations change from Shichahai and the 798 Art District to Wukang Road and the West Bund.
+
+![Antigravity recommends places in each city in two fresh chats after a single change to the profile.](assets/demos/en/04-city.gif)
+
+## Get started
+
+### 1. Send this to your assistant
+
+For a shared library, use an assistant that can access your GitHub. To try it on one computer, open an empty private folder in your assistant. Already using Who-am-I? Have your existing library address handy.
+
+Paste the whole message below into a new chat. Your assistant will explain the setup and wait for you to confirm.
+
+```text
+Help me set up Who-am-I. First read AGENTS.md and
+rules/onboarding.md in this project.
+https://github.com/EricFeng9/Who-am-I-Public
+Use my existing library if I have one.
+Tell me where you'll save my notes and what you'll record.
+Wait for my approval before making changes.
+Guide me one step at a time, even if the link won't open.
+```
+
+**If the link won’t open**
+
+- On a computer, [download the blank template](https://github.com/EricFeng9/Who-am-I-Public/archive/refs/heads/main.zip) and unzip it into a private folder. Open the folder containing `AGENTS.md` in your assistant. Say “Can we use this folder? Show me the location and rules, then wait for my approval.” Once you approve, skip to step 3.
+- On the web, ask “Can you connect to my GitHub? Walk me through granting access.” If your assistant can only browse, try one that can read and write files.
+
+### 2. Choose where to keep your notes
+
+Pick the reply that fits you.
+
+| What you want | What to say |
+| --- | --- |
+| Share notes across devices and assistants | “I'm new. Help me create a private repository in my GitHub account. Walk me through any permissions you need.” |
+| Try it on this computer | “I'm new. Keep everything on this computer. Suggest a location inside my current private folder and tell me what you'll record.” |
+| Use an existing library | “Use my original library and keep my notes and settings.” Include the private repository link or open the original folder. |
+
+For local use, check that the proposed folder is yours. A folder on your own server works too if your assistant can reach it.
+
+On GitHub, look for **Private** next to your repository name. If you need to create it yourself, open [New repository](https://github.com/new), enter a name, select **Private** and click **Create repository**. Give your assistant that link. Keep personal notes in your own private repository.
+
+**For a new library, check the proposed location and rules before you confirm.**
+
+> Yes, create and enable it with those settings. Send me the location when you're done.
+
+For an existing library, check that your assistant found the original files. You can skip setup and go straight to step 3.
+
+### 3. Save something small
+
+Try a book you're reading. Replace the example title with one of your own.
+
+> I'm reading The Little Prince this week. Save that and show me where you wrote it.
+
+Open the file and check the title. If the assistant just says “I’ll remember,” ask “Which file did you save it in? Show me the original note.”
+
+You can start without filling out a profile. If you prefer, say “Ask me one question at a time to get to know me” or “Draft a profile from what you already know. Let me review it before you save anything.”
+
+### 4. Try a different assistant
+
+1. Ask the first assistant, “Give me a one-line instruction for another AI to read my library. Leave out the book title.”
+2. Open a new chat in a second assistant. Paste the instruction and grant read access to the same private library. For local notes, open the same folder in both assistants.
+3. Ask “What book am I reading this week? Show me the source.” Check the title and the file it used.
+
+**Want this to work in future chats?** Ask “Can you find my library automatically next time? Show me what you'd add and keep my existing instructions.” After you approve, try the same question in a new chat without giving the address. If the assistant can't remember a location across chats, keep the one-line instruction handy.
+
+### Which assistants work?
+
+These are the author's setups. ✅ Available　⚙️ Needs setup　❌ Unavailable with this connection
 
 | AI | Read | Save | GitHub read/write | Calendar | Alerts | Drive | Email |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -20,113 +111,61 @@ Who-am-I is a template for a personal memory library you control. Keep the stori
 | Antigravity | ✅ | ✅ | ⚙️ | ⚙️ | ⚙️ | ⚙️ | ⚙️ |
 | Gemini web (imported snapshot) | ⚙️ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 
-## Get started
+Read access is enough to answer questions. Saving changes requires write access. Ask “Check my Who-am-I setup. What works, and what do I still need to do?”
 
-Send this to an assistant that can work with files or repositories.
+### Everyday uses
 
-```text
-Read AGENTS.md at https://github.com/EricFeng9/Who-am-I-Public first. Follow its setup guide to connect my private library or create one. Explain the location and rules in three sentences, then wait for my confirmation. Guide me one step at a time.
-```
+These five everyday tasks need only a folder your assistant can read and write. It should tell you what it saves and where. It should ask first before saving sensitive information or changing your long-term preferences or its instructions.
 
-**Starting fresh?** We recommend a separate **private** GitHub repository. A local folder or your own NAS works too. Keep personal details out of the public template. There's no Who-am-I app to install.
-
-**Can't open the link?** Ask your assistant to guide you through connecting GitHub, or open the blank template folder in an assistant with local file access. Wait until it has read the rules and explained where it will store your files before you confirm.
-
-**Already have a library?** Give your new assistant the address of your **private library** or a folder it can access. Ask it to use that library. Read-only access is enough to try your first question.
-
-Once you approve the setup, start chatting. You can also ask for a short introduction or let your assistant draft a profile from memories you choose to share. You can skip the profile and calendar entirely. [Setup instructions for agents](rules/onboarding.md)
-
-## Try another assistant
-
-Tell Antigravity your cat's name once. Ask it for a one-line instruction to give another assistant read-only access. Paste that instruction into a **new Codex chat**, allow access to the same private library and ask, “What's my cat's name again?”
-
-![Antigravity saves the name Niangao. Codex answers with the same name in a new chat.](assets/demos/en/01-cat.gif)
-
-### Correct a detail yourself
-
-Change the city in your profile from Beijing to Shanghai. Ask the same question in two fresh chats and watch the weekend suggestions change.
-
-![Antigravity suggests Beijing's 798 Art District and Shichahai before the edit, then Wukang Road and the West Bund in Shanghai.](assets/demos/en/04-city.gif)
-
-<details>
-<summary>Just an update, or something to track?</summary>
-
-Add “Track it for me” to the same message to put an application on your to-do list.
-
-![Both chats save the news. The first asks about tracking. The second adds a to-do after an explicit request.](assets/demos/en/03-internship.gif)
-
-</details>
-
-<details>
-<summary>What should I do next summer?</summary>
-
-Tell Codex about your degree, research interests and plans for a PhD. Ask Antigravity how to spend your summer.
-
-![Antigravity recommends a summer research placement based on the user's computer vision background and plans for a PhD abroad.](assets/demos/en/02-summer.gif)
-
-</details>
-
-## Core features
-
-All five work with ordinary text files in a private location your assistant can read and write.
-
-| Feature | What you can do |
+| What you want | What to say |
 | --- | --- |
-| Profile and lasting memories | Keep track of people, projects, decisions and how your thinking changed. |
-| Journal | Keep highlights and feelings from everyday conversations. Say “Don't save this” at any time. |
-| To-dos and progress | Record plans and pending results. Choose which ones to follow up on. |
-| Find and correct | Inspect the source of an answer. Edit the file yourself or ask for a correction. |
-| Continue across assistants | Let another assistant read the latest records without forwarding your chats. |
+| Remember a fact | “I live in Hangzhou now. I went to university in Suzhou.” |
+| Keep a journal | “I found a book I've wanted for years in a secondhand shop today. It made my day.” |
+| Track a task | “Track my submission until the editor confirms receipt.” Later, try “Stop following up but keep the submission record.” |
+| Check and correct something | “Where did you find Hangzhou? I've moved to Ningbo. Please update it.” |
+| Continue with another AI | Give it access to your notes and ask “Which replies am I still waiting for?” |
 
-**Your assistant tells you what it saves.** If a follow-up or reminder might help, it asks first. Clear requests can go ahead. No answer means the update stays a note. You can stop notifications while keeping a task open.
+### Optional connections
 
-Your assistant shows you proposed changes to operating rules, lasting preferences and cross-session instructions and waits for approval. Sensitive details require separate confirmation.
+**An assistant can save your interview time in a file. To remind you before the interview, it needs a tool that can send notifications.**
 
-## Optional integrations
+Connect each service when you need it. If a connection is missing, your assistant should explain what access it needs and ask whether you want to connect. Some platforms call these tools connectors or MCP servers.
 
-**Saving an interview time takes a file. Sending an alert takes a notification service.**
-
-| Integration | What it needs | Without it |
+| What you want | What to say | How to check |
 | --- | --- | --- |
-| Cross-device sync | A shared remote, Git or a private sync service | Work locally and see which changes haven't synced. |
-| Calendar sync | Permission to read and write your chosen calendar | Dates stay in the library. |
-| Reminders and reports | A scheduler, calendar alerts or a background service | No guaranteed push notification. You can ask for a follow-up in your next chat. |
-| Cloud files | An authorized drive or attachment service | Keep originals locally where permitted. Missing files stay marked for archiving. |
-| External updates | Access to a source such as email, plus a trigger for recurring checks | Tell your assistant the news and it can update the same record. |
+| Sync across devices | “Help me use the same library on my other computer.” | Look up the newest note on the other device. |
+| Update a calendar | “Put Friday's interview on my calendar from 3 to 4 pm.” | Check the time in your calendar. Rescheduling should leave one event. |
+| Get reminders or reports | “Remind me once, 30 minutes before the interview.” | Check the notification time and delivery method. A to-do entry alone can't send an alert. |
+| Keep original files | “Save this packing list in my private drive.” | Follow the link and open the original file. |
+| Follow up on email | “Check only the editor's reply. Close the task if they received my work. Don't send anything.” | Check the source message and task status. Recurring checks need separate approval. |
 
-Use tools you already have. When a missing capability would help, your assistant explains what it needs and can guide you through an MCP tool or connector. Local files need no additional service. Web assistants may need a connector just to reach your library.
+If one service is unavailable, the rest of your library still works. Ask what remains undone. You can say “Stop the alert but keep the event” or “Don't save this conversation.”
 
 ## How it works
 
-Who-am-I uses Markdown, relative links and instructions for the assistant. Open the files in a text editor. The core needs no database, embedding service or dedicated server.
+Your library contains ordinary Markdown text files. Each assistant looks up the relevant topic and reads the original record. Two assistants with access to the same up-to-date files can share context without exchanging chat histories.
 
 ```mermaid
 flowchart LR
-    A[Assistant A saves an update] --> E[Original record in your library]
-    U[You review and edit] <--> E
-    B[Assistant B gets a question] --> I[INDEX.md selects a topic]
-    I --> S[Relevant index]
-    S --> E
-    E --> R[Assistant B checks the source and answers]
+    A[First assistant] -->|Saves an update| E[Your private notes]
+    U[You] <-->|Review and edit| E
+    B[Second assistant] -->|Looks up the topic| I[Topic index]
+    I -->|Opens the record| E
+    E -->|Checks the facts| B
 ```
 
-| Location | Purpose |
+| Open this in your library | What you'll find |
 | --- | --- |
-| [AGENTS.md](AGENTS.md) and [rules/](rules/) | Instructions for setup, consent, retrieval, updates and verification. |
-| [INDEX.md](INDEX.md) and [indexes/](indexes/) | Find the right source by topic. Entries use stable titles, categories, keywords and links. |
-| [events/](events/) | One record per subject, with a stable ID and path. Updates stay in the same file. |
+| [AGENTS.md](AGENTS.md) and [rules/](rules/) | Instructions you can customize, including when to ask before saving and how to handle reminders. |
+| [INDEX.md](INDEX.md) and [indexes/](indexes/) | Links by topic, such as people, experiences, projects and tasks. |
+| [events/](events/) | Your [profile](events/profile.md) and a record for each item. Updates stay in the original file. |
 | [journal/](journal/) | Daily thoughts and feelings, with links to related records. |
-| [documents/](documents/) | Originals stored with the library. External files are referenced from their records. |
+| [documents/](documents/) | Original files kept in the library. Each record can also link to files in your private drive. |
 
-**How can another assistant pick up the thread?** Say “I applied for an internship. Track the interview invitation for me.” Your assistant saves the application, marks the follow-up as waiting and links it from the to-do index. Ask another assistant “What am I waiting for?” and it follows that link to check the latest status. When the invitation arrives, the link moves to the completed index for that year. The original file stays put.
+Suppose you're waiting for an editor to confirm receipt. Your [to-do list](indexes/todo.md) links to the submission record. When the confirmation arrives, the link moves to that year's [completed list](indexes/done.md). The original file stays where it was, so another assistant can still find the history.
 
-**What if two assistants edit at once?** A shared library uses the latest version on your chosen remote. A local library uses your chosen folder. Assistants check for changes before saving, preserve independent updates and ask when the same fact has conflicting versions. They read the result back. [Conflict handling](rules/sync.md)
+**What if two assistants edit at once?** For a shared library, assistants check the latest remote copy. For a local one, they check the folder you selected. They can combine separate entries for the same day. If they disagree about one fact, they should ask you. [How changes are reconciled](rules/sync.md)
 
-**Do I have to connect every time?** An assistant with custom instructions may be able to remember the library location. It shows you the exact text and scope first, preserves existing instructions and gives you steps to paste the text yourself when needed.
+**Want to check or update your library?** Say “Check my Who-am-I setup” for a [read-only check](rules/checkup.md). Say “Check for updates and show me what would change” to [compare versions](rules/upgrade.md). Review changes before installing them to keep your notes and custom rules intact.
 
-## Check and update
-
-- **“Check my Who-am-I setup.”** A [read-only check](rules/checkup.md) reports access, evidence of write capability, index health and integrations. Anything it can't verify is marked accordingly.
-- **“Are there updates for Who-am-I?”** [Check for changes](rules/upgrade.md) against the published template. Review the proposed changes before upgrading. Keep your records, files and custom rules.
-
-[Changelog](CHANGELOG.md) · [Capabilities](rules/capabilities.md) · [Privacy](rules/privacy.md)
+[Changelog](CHANGELOG.md) · [Setup guide](rules/onboarding.md) · [Features and permissions](rules/capabilities.md) · [Privacy](rules/privacy.md)
