@@ -71,7 +71,7 @@ Your agent will walk you through setup.
 To use another agent, fill in your own repository address and send it this message.
 
 ```text
-Connect to my existing Who-am-I repository.
+Follow AGENTS.md in my existing Who-am-I repository to connect it.
 <your private repository URL or local folder path>
 Help me save instructions so new chats can find it.
 ```
