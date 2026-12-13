@@ -90,11 +90,11 @@ These are the results with the author’s accounts and settings. ✅ Available�
 
 | Assistant | Read notes | Write notes | GitHub read/write | Calendar | Reminders | Cloud storage | Email |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| ChatGPT web | ✅ | ✅ | ✅ | ⚙️ | ⚙️ | ⚙️ | ⚙️ |
-| Muse | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| ChatGPT (Codex) desktop | ✅ | ✅ | ✅ | ⚙️ | ⚙️ | ⚙️ | ⚙️ |
+| ChatGPT web | ✅ | ✅ | ⚙️ | ⚙️ | ⚙️ | ⚙️ | ⚙️ |
+| Muse | ✅ | ✅ | ⚙️ | ⚙️ | ⚙️ | ⚙️ | ⚙️ |
+| ChatGPT (Codex) desktop | ✅ | ✅ | ⚙️ | ⚙️ | ⚙️ | ⚙️ | ⚙️ |
 | Antigravity | ✅ | ✅ | ⚙️ | ⚙️ | ⚙️ | ⚙️ | ⚙️ |
-| Gemini web (imported snapshot only) | ⚙️ | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Gemini web (imported snapshot only) | ✅ | ✅ | ❌ | ⚙️ | ⚙️ | ⚙️ | ⚙️ |
 
 **Core features** work with file access alone. Your assistant can save updates, keep a journal, look up and correct notes, and manage a to-do list.
 
