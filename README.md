@@ -17,7 +17,7 @@ Who-am-I 是你和不同 AI 共用的私人记忆库。你照常聊天，AI 把�
 不用安装 Who-am-I。第一次用，把这段话发给[能读写文件或 GitHub 仓库的 AI](#哪些-ai-能用)。已经有记忆库，可以[直接接着用](#接入旧库)。
 
 ```text
-请按这里的 AGENTS.md 帮我建个私人记忆库，叫 my-notes。
+请按这里的 AGENTS.md 帮我建个私人记忆库，叫 who-am-ai。
 https://github.com/EricFeng9/Who-am-I-Public
 先用两三句话说说存在哪儿、会记什么，等我确认。
 建好后，给我一句带地址的话，让其他 AI 只读这份记忆库。
