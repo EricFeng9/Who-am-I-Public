@@ -6,11 +6,11 @@
 
 Who-am-I 是你和不同 AI 共用的私人记忆库。你照常聊天，AI 帮你把近况、计划和待办整理成笔记。文件归你保管，随时能打开看，也能自己改。
 
-周六请朋友来家里吃饭。你跟 Codex 说过谁吃素、谁不吃辣，换到 Antigravity 问菜单，就不用再交代一遍了。
+周六请朋友来家里吃饭。你跟 ChatGPT 说过谁吃素、谁不吃辣，换到 Antigravity 问菜单，就不用再交代一遍了。
 
 <picture>
   <source media="(max-width: 680px)" srcset="assets/demos/zh/small-01-cross-ai-dinner.gif">
-  <img alt="Codex 记下朋友的忌口。Antigravity 只听到「周六请客，做点什么菜好？」就推荐了菌菇豆腐煲和蒜蓉时蔬。" src="assets/demos/zh/01-cross-ai-dinner.gif">
+  <img alt="ChatGPT 记下朋友的忌口。Antigravity 只听到「周六请客，做点什么菜好？」就推荐了菌菇豆腐煲和蒜蓉时蔬。" src="assets/demos/zh/01-cross-ai-dinner.gif">
 </picture>
 
 <a name="一句话开始"></a>
@@ -58,18 +58,18 @@ https://github.com/EricFeng9/Who-am-I-Public
 
 ## 平时怎么用
 
-**搬家还有什么没办？** 纸箱买好了，宽带也退了。告诉 Antigravity，它就能在 Codex 记下的清单里划掉这两项。还剩一件，约搬家车。
+**搬家还有什么没办？** 纸箱买好了，宽带也退了。告诉 Antigravity，它就能在 Muse 记下的清单里划掉这两项。还剩一件，约搬家车。
 
 <picture>
   <source media="(max-width: 680px)" srcset="assets/demos/zh/small-02-progress-moving.gif">
-  <img alt="Codex 记下三件搬家待办。Antigravity 听说纸箱已买、宽带已退，更新清单后只剩约搬家车。" src="assets/demos/zh/02-progress-moving.gif">
+  <img alt="Muse 记下三件搬家待办。Antigravity 听说纸箱已买、宽带已退，更新清单后只剩约搬家车。" src="assets/demos/zh/02-progress-moving.gif">
 </picture>
 
 **改主意了，自己改一行笔记。** 本来想送妈妈茶叶，AI 建议在贺卡上写「冬天泡杯热茶暖暖身」。打开笔记，把礼物改成运动鞋，再问同一句话，这次它写到了穿新鞋散步。
 
 <picture>
   <source media="(max-width: 680px)" srcset="assets/demos/zh/small-03-edit-yourself-gift.gif">
-  <img alt="我把笔记里的茶叶改成轻便运动鞋。新对话里没提礼物是什么，Antigravity 在贺卡里写到了穿新鞋散步。" src="assets/demos/zh/03-edit-yourself-gift.gif">
+  <img alt="我把 ChatGPT 记下的礼物从茶叶改成轻便运动鞋。新对话里没提礼物是什么，Antigravity 在贺卡里写到了穿新鞋散步。" src="assets/demos/zh/03-edit-yourself-gift.gif">
 </picture>
 
 ## 哪些 AI 能用？
@@ -94,6 +94,6 @@ https://github.com/EricFeng9/Who-am-I-Public
 
 不同 AI 读的是同一份笔记，不用互传聊天记录。笔记是普通的 Markdown 文本，用记事本就能打开、修改。
 
-比如，Codex 把聚餐的事写进 `events/`，再到 `indexes/` 里加一条指向这份笔记的链接。你问菜单时，Antigravity 就能顺着链接找到原文。日记按日期放在 `journal/`，保存在库里的附件放在 `documents/`。
+比如，ChatGPT 把聚餐的事写进 `events/`，再到 `indexes/` 里加一条指向这份笔记的链接。你问菜单时，Antigravity 就能顺着链接找到原文。日记按日期放在 `journal/`，保存在库里的附件放在 `documents/`。
 
 AI 每次写完都要告诉你改了什么、存在哪儿。只有你要求或同意，它才会添加待办或设提醒。记录敏感信息、修改长期偏好或规则前，也要先问你。哪次不想留记录，直接说「这次别记进 Who-am-I」。
