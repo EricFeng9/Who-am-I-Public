@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="248" viewBox="0 0 840 248" role="img" aria-labelledby="title desc" xml:lang="en">
-  <title id="title">How Muse finds your dinner plans</title>
-  <desc id="desc">Muse follows the Experiences link in INDEX.md, opens Dinner with friends and checks the dietary notes in events/dinner.md.</desc>
+  <title id="title">Finding your dinner plans</title>
+  <desc id="desc">Your agent follows the Experiences link in INDEX.md, opens Dinner with friends and checks the dietary notes in events/dinner.md.</desc>
   <style>
     :root{--bg:#f3f6fa;--sheet:#ffffff;--edge:#cad6e6;--fine:#e3eaf3;--ink:#122442;--muted:#425777;--line:#6780a2;--soft:#e5edf7;--sea:#04766d;--pale:#d9f6ef;--blue:#2558b5;--sky:#e5efff;--purple:#7952c5;--lilac:#f1ebff;--sand:#fff0d7;--amber:#995210;--header:#132745;--white:#fff;--turquoise:#62dfc9;--smoke:#d7e4f7;--night:#242038;--purpleLine:#9b82df;--bubble:#45396f}
     @media(prefers-color-scheme:dark){:root{--bg:#161d29;--sheet:#202b3b;--edge:#394a62;--fine:#344355;--ink:#f1f5fd;--muted:#c1cfe3;--line:#93abcc;--soft:#303f57;--sea:#73e6d3;--pale:#143f40;--blue:#a1c7ff;--sky:#223f6c;--purple:#c3a3ff;--lilac:#3f335e;--sand:#503d26;--amber:#ffd28f;--header:#0b1526;--white:#fff;--turquoise:#62dfc9;--smoke:#d7e4f7;--night:#29243e;--purpleLine:#bc9fff;--bubble:#493e76}}

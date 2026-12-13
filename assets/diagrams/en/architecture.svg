@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="460" viewBox="0 0 840 460" role="img" aria-labelledby="title desc" xml:lang="en">
   <title id="title">One private library shared across assistants</title>
-  <desc id="desc">ChatGPT writes, you review and edit, and Muse reads. The folder holds rules, indexes, event records, journal entries and attachments.</desc>
+  <desc id="desc">Agent A writes, you review and edit, and Agent B reads. The folder holds rules, indexes, event records, journal entries and attachments.</desc>
   <style>
     :root{--bg:#f3f6fa;--sheet:#ffffff;--edge:#cad6e6;--fine:#e3eaf3;--ink:#122442;--muted:#425777;--line:#6780a2;--soft:#e5edf7;--sea:#04766d;--pale:#d9f6ef;--blue:#2558b5;--sky:#e5efff;--purple:#7952c5;--lilac:#f1ebff;--sand:#fff0d7;--amber:#995210;--header:#132745;--white:#fff;--turquoise:#62dfc9;--smoke:#d7e4f7;--night:#242038;--purpleLine:#9b82df;--bubble:#45396f}
     @media(prefers-color-scheme:dark){:root{--bg:#161d29;--sheet:#202b3b;--edge:#394a62;--fine:#344355;--ink:#f1f5fd;--muted:#c1cfe3;--line:#93abcc;--soft:#303f57;--sea:#73e6d3;--pale:#143f40;--blue:#a1c7ff;--sky:#223f6c;--purple:#c3a3ff;--lilac:#3f335e;--sand:#503d26;--amber:#ffd28f;--header:#0b1526;--white:#fff;--turquoise:#62dfc9;--smoke:#d7e4f7;--night:#29243e;--purpleLine:#bc9fff;--bubble:#493e76}}
@@ -23,7 +23,7 @@
     <path d="M26 46H72M26 55H59" fill="none" stroke="var(--line)" stroke-width="3"/>
     <path d="M83 51L88 56L99 43" fill="none" stroke="var(--sea)" stroke-width="3.3"/>
   </g>
-  <text x="140" y="113" font-size="20" font-weight="650" fill="var(--ink)" text-anchor="middle">ChatGPT</text>
+  <text x="140" y="113" font-size="20" font-weight="650" fill="var(--ink)" text-anchor="middle">Agent A</text>
   <path d="M110 124L110 154" fill="none" stroke="var(--blue)" stroke-width="2"/><path transform="translate(110 154) rotate(90)" d="M-5 -5L0 0L-5 5" fill="none" stroke="var(--blue)" stroke-width="2"/>
   <text x="124" y="145" font-size="17" font-weight="550" fill="var(--blue)" text-anchor="start">Write</text>
 
@@ -58,7 +58,7 @@
     <path d="M26 46H72M26 55H59" fill="none" stroke="var(--smoke)" stroke-width="3"/>
     <path d="M77 56H92M77 47H85" fill="none" stroke="var(--turquoise)" stroke-width="3"/>
   </g>
-  <text x="700" y="113" font-size="20" font-weight="650" fill="var(--ink)" text-anchor="middle">Muse</text>
+  <text x="700" y="113" font-size="20" font-weight="650" fill="var(--ink)" text-anchor="middle">Agent B</text>
   <path d="M670 154L670 124" fill="none" stroke="var(--purple)" stroke-width="2"/><path transform="translate(670 124) rotate(-90)" d="M-5 -5L0 0L-5 5" fill="none" stroke="var(--purple)" stroke-width="2"/>
   <text x="684" y="145" font-size="17" font-weight="550" fill="var(--purple)" text-anchor="start">Read</text>
 

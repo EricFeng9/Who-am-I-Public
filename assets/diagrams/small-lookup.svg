@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="390" height="377" viewBox="0 0 390 377" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
-  <title id="title">Muse 怎样找到聚餐笔记</title>
+  <title id="title">聚餐笔记的查找路径</title>
   <desc id="desc">从 INDEX.md 选择生活经历，在 indexes/experiences.md 找到朋友聚餐的链接，再打开 events/dinner.md，核对一位朋友吃素、一位不吃辣。</desc>
   <style>
     :root{--bg:#f3f6fa;--sheet:#ffffff;--edge:#cad6e6;--fine:#e3eaf3;--ink:#122442;--muted:#425777;--line:#6780a2;--soft:#e5edf7;--sea:#04766d;--pale:#d9f6ef;--blue:#2558b5;--sky:#e5efff;--purple:#7952c5;--lilac:#f1ebff;--sand:#fff0d7;--amber:#995210;--header:#132745;--white:#fff;--turquoise:#62dfc9;--smoke:#d7e4f7;--night:#242038;--purpleLine:#9b82df;--bubble:#45396f}
