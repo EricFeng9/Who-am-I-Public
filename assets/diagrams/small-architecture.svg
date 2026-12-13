@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="385" viewBox="0 0 390 385" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">不同 AI 访问同一个私人记忆库</title>
+  <desc id="desc">ChatGPT 写入，你可以查看和修改，Muse 读取。库里放着操作规则、查找目录、原始笔记、日记和附件。</desc>
+  <style>
+    :root{--bg:#f3f6fa;--sheet:#ffffff;--edge:#cad6e6;--fine:#e3eaf3;--ink:#122442;--muted:#425777;--line:#6780a2;--soft:#e5edf7;--sea:#04766d;--pale:#d9f6ef;--blue:#2558b5;--sky:#e5efff;--purple:#7952c5;--lilac:#f1ebff;--sand:#fff0d7;--amber:#995210;--header:#132745;--white:#fff;--turquoise:#62dfc9;--smoke:#d7e4f7;--night:#242038;--purpleLine:#9b82df;--bubble:#45396f}
+    @media(prefers-color-scheme:dark){:root{--bg:#161d29;--sheet:#202b3b;--edge:#394a62;--fine:#344355;--ink:#f1f5fd;--muted:#c1cfe3;--line:#93abcc;--soft:#303f57;--sea:#73e6d3;--pale:#143f40;--blue:#a1c7ff;--sky:#223f6c;--purple:#c3a3ff;--lilac:#3f335e;--sand:#503d26;--amber:#ffd28f;--header:#0b1526;--white:#fff;--turquoise:#62dfc9;--smoke:#d7e4f7;--night:#29243e;--purpleLine:#bc9fff;--bubble:#493e76}}
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+    .path{font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace}
+    path,rect,line{stroke-linecap:round;stroke-linejoin:round}
+  </style>
+  <rect x="0" y="0" width="390" height="385" rx="17" fill="var(--bg)"/>
+
+  <g id="chatgpt" transform="translate(65 10) scale(0.57) matrix(1 .225 -.49 .79 -39 0)">
+    <rect x="2" y="4" width="112" height="72" rx="8" fill="var(--soft)" stroke="var(--line)" stroke-width="1.3"/>
+    <rect x="0" y="0" width="112" height="72" rx="8" fill="var(--sheet)" stroke="var(--line)" stroke-width="1.35"/>
+    <path d="M1 15L111 15" fill="none" stroke="var(--edge)" stroke-width="1.4"/>
+    <circle cx="10" cy="7.5" r="1.8" fill="var(--line)"/>
+    <circle cx="16" cy="7.5" r="1.8" fill="var(--line)"/>
+    <circle cx="22" cy="7.5" r="1.8" fill="var(--line)"/>
+    <rect x="38" y="22" width="64" height="13" rx="6" fill="var(--sky)"/>
+    <path d="M47 28.5H92" fill="none" stroke="var(--blue)" stroke-width="2.8"/>
+    <circle cx="15" cy="46" r="4.8" fill="var(--sea)"/>
+    <path d="M26 46H72M26 55H59" fill="none" stroke="var(--line)" stroke-width="3"/>
+    <path d="M83 51L88 56L99 43" fill="none" stroke="var(--sea)" stroke-width="3.3"/>
+  </g>
+  <text x="65" y="81" font-size="16" font-weight="650" fill="var(--ink)" text-anchor="middle">ChatGPT</text>
+  <path d="M44 92L44 121" fill="none" stroke="var(--blue)" stroke-width="1.8"/><path transform="translate(44 121) rotate(90)" d="M-4 -4L0 0L-4 4" fill="none" stroke="var(--blue)" stroke-width="1.8"/>
+  <text x="55" y="111.5" font-size="14" font-weight="550" fill="var(--blue)" text-anchor="start">写入</text>
+
+  <g id="edit" transform="translate(195 10) scale(0.57) matrix(1 .225 -.49 .79 -39 0)">
+    <rect x="6" y="5" width="104" height="73" rx="5" fill="var(--soft)" stroke="var(--line)" stroke-width="1.5"/>
+    <rect x="4" y="2" width="104" height="73" rx="5" fill="var(--sheet)" stroke="var(--line)" stroke-width="1.3"/>
+    <rect x="2" y="-1" width="104" height="73" rx="5" fill="var(--sheet)" stroke="var(--line)" stroke-width="1.4"/>
+    <path d="M0 9h10" fill="none" stroke="var(--line)" stroke-width="3.2"/>
+    <path d="M0 22h10" fill="none" stroke="var(--line)" stroke-width="3.2"/>
+    <path d="M0 35h10" fill="none" stroke="var(--line)" stroke-width="3.2"/>
+    <path d="M0 48h10" fill="none" stroke="var(--line)" stroke-width="3.2"/>
+    <path d="M0 61h10" fill="none" stroke="var(--line)" stroke-width="3.2"/>
+    <path d="M18 16H58" fill="none" stroke="var(--ink)" stroke-width="4"/>
+    <path d="M18 29H84M18 40H85M18 51H51" fill="none" stroke="var(--edge)" stroke-width="3"/>
+    <path d="M18 60H44" fill="none" stroke="var(--turquoise)" stroke-width="4"/>
+    <g transform="translate(55 54) rotate(-46)"><path d="M0 0L13 -6H75Q79 -6 79 -2V2Q79 6 75 6H13Z" fill="var(--pale)" stroke="var(--sea)" stroke-width="1.4"/><path d="M13 -6H66V6H13Z" fill="var(--sea)"/><path d="M0 0L6 -2V2Z" fill="var(--ink)"/><path d="M13 -1H65" fill="none" stroke="var(--turquoise)" stroke-width="2"/></g>
+  </g>
+  <text x="195" y="81" font-size="16" font-weight="650" fill="var(--ink)" text-anchor="middle">你</text>
+  <path d="M159 92L159 121" fill="none" stroke="var(--sea)" stroke-width="1.8"/><path transform="translate(159 121) rotate(90)" d="M-4 -4L0 0L-4 4" fill="none" stroke="var(--sea)" stroke-width="1.8"/><path transform="translate(159 92) rotate(270)" d="M-4 -4L0 0L-4 4" fill="none" stroke="var(--sea)" stroke-width="1.8"/>
+  <text x="170" y="111.5" font-size="14" font-weight="550" fill="var(--sea)" text-anchor="start">查看、修改</text>
+
+  <g id="muse" transform="translate(325 10) scale(0.57) matrix(1 .225 -.49 .79 -39 0)">
+    <rect x="2" y="4" width="112" height="72" rx="8" fill="var(--bubble)" stroke="var(--purpleLine)" stroke-width="1.3"/>
+    <rect x="0" y="0" width="112" height="72" rx="8" fill="var(--night)" stroke="var(--purpleLine)" stroke-width="1.35"/>
+    <path d="M1 15L111 15" fill="none" stroke="var(--bubble)" stroke-width="1.4"/>
+    <circle cx="10" cy="7.5" r="1.8" fill="var(--purpleLine)"/>
+    <circle cx="16" cy="7.5" r="1.8" fill="var(--purpleLine)"/>
+    <circle cx="22" cy="7.5" r="1.8" fill="var(--purpleLine)"/>
+    <rect x="38" y="22" width="64" height="13" rx="6" fill="var(--bubble)"/>
+    <path d="M47 28.5H92" fill="none" stroke="var(--smoke)" stroke-width="2.8"/>
+    <circle cx="15" cy="46" r="4.8" fill="var(--purpleLine)"/>
+    <path d="M26 46H72M26 55H59" fill="none" stroke="var(--smoke)" stroke-width="3"/>
+    <path d="M77 56H92M77 47H85" fill="none" stroke="var(--turquoise)" stroke-width="3"/>
+  </g>
+  <text x="325" y="81" font-size="16" font-weight="650" fill="var(--ink)" text-anchor="middle">Muse</text>
+  <path d="M304 121L304 92" fill="none" stroke="var(--purple)" stroke-width="1.8"/><path transform="translate(304 92) rotate(-90)" d="M-4 -4L0 0L-4 4" fill="none" stroke="var(--purple)" stroke-width="1.8"/>
+  <text x="315" y="111.5" font-size="14" font-weight="550" fill="var(--purple)" text-anchor="start">读取</text>
+
+  <g id="private-folder">
+    <rect x="12" y="129" width="366" height="242" rx="12" fill="var(--sheet)" stroke="var(--edge)" stroke-width="1.1"/>
+    <path d="M12 171V141q0 -12 12 -12h342q12 0 12 12v30Z" fill="var(--header)"/>
+    <g transform="translate(25 140)"><path d="M0 4Q0 1 3 1H10L14 5H24Q27 5 27 8V17Q27 20 24 20H3Q0 20 0 17Z" fill="var(--turquoise)"/><path d="M1 8H26" fill="none" stroke="var(--header)" stroke-width="1.5"/></g>
+    <text x="61" y="155.5" font-size="16" font-weight="600" fill="var(--white)" text-anchor="start">你的私人记忆库</text>
+    <text x="365" y="155" font-size="13.3" font-weight="400" fill="var(--smoke)" text-anchor="end">GitHub 私有库 / 本地 / NAS</text>
+    <text x="25" y="196" font-size="14.5" font-weight="600" fill="var(--ink)" text-anchor="start">规则</text>
+    <text x="69" y="195.4" font-size="13.6" font-weight="500" fill="var(--blue)" text-anchor="start" class="path">AGENTS.md · rules/</text>
+    <text x="243" y="196" font-size="14" font-weight="400" fill="var(--muted)" text-anchor="start">何时要先问你</text>
+    <path d="M25 211L365 211" fill="none" stroke="var(--fine)" stroke-width="1"/>
+    <text x="25" y="236" font-size="14.5" font-weight="600" fill="var(--ink)" text-anchor="start">目录</text>
+    <text x="69" y="235.4" font-size="13.6" font-weight="500" fill="var(--blue)" text-anchor="start" class="path">INDEX.md · indexes/</text>
+    <text x="243" y="236" font-size="14" font-weight="400" fill="var(--muted)" text-anchor="start">按问题找笔记</text>
+    <path d="M25 251L365 251" fill="none" stroke="var(--fine)" stroke-width="1"/>
+    <text x="25" y="276" font-size="14.5" font-weight="600" fill="var(--ink)" text-anchor="start">原文</text>
+    <text x="69" y="275.4" font-size="13.6" font-weight="500" fill="var(--blue)" text-anchor="start" class="path">events/</text>
+    <text x="243" y="276" font-size="14" font-weight="400" fill="var(--muted)" text-anchor="start">经历、决定和待办</text>
+    <path d="M25 291L365 291" fill="none" stroke="var(--fine)" stroke-width="1"/>
+    <text x="25" y="316" font-size="14.5" font-weight="600" fill="var(--ink)" text-anchor="start">日记</text>
+    <text x="69" y="315.4" font-size="13.6" font-weight="500" fill="var(--blue)" text-anchor="start" class="path">journal/</text>
+    <text x="243" y="316" font-size="14" font-weight="400" fill="var(--muted)" text-anchor="start">当天的想法和感受</text>
+    <path d="M25 331L365 331" fill="none" stroke="var(--fine)" stroke-width="1"/>
+    <text x="25" y="356" font-size="14.5" font-weight="600" fill="var(--ink)" text-anchor="start">附件</text>
+    <text x="69" y="355.4" font-size="13.6" font-weight="500" fill="var(--blue)" text-anchor="start" class="path">documents/</text>
+    <text x="243" y="356" font-size="14" font-weight="400" fill="var(--muted)" text-anchor="start">库内的文件原件</text>
+  </g>
+</svg>
