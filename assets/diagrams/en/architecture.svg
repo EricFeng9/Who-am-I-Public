@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="460" viewBox="0 0 840 460" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">One private library shared across assistants</title>
+  <desc id="desc">ChatGPT writes, you review and edit, and Muse reads. The folder holds rules, indexes, event records, journal entries and attachments.</desc>
+  <style>
+    :root{--bg:#f3f6fa;--sheet:#ffffff;--edge:#cad6e6;--fine:#e3eaf3;--ink:#122442;--muted:#425777;--line:#6780a2;--soft:#e5edf7;--sea:#04766d;--pale:#d9f6ef;--blue:#2558b5;--sky:#e5efff;--purple:#7952c5;--lilac:#f1ebff;--sand:#fff0d7;--amber:#995210;--header:#132745;--white:#fff;--turquoise:#62dfc9;--smoke:#d7e4f7;--night:#242038;--purpleLine:#9b82df;--bubble:#45396f}
+    @media(prefers-color-scheme:dark){:root{--bg:#161d29;--sheet:#202b3b;--edge:#394a62;--fine:#344355;--ink:#f1f5fd;--muted:#c1cfe3;--line:#93abcc;--soft:#303f57;--sea:#73e6d3;--pale:#143f40;--blue:#a1c7ff;--sky:#223f6c;--purple:#c3a3ff;--lilac:#3f335e;--sand:#503d26;--amber:#ffd28f;--header:#0b1526;--white:#fff;--turquoise:#62dfc9;--smoke:#d7e4f7;--night:#29243e;--purpleLine:#bc9fff;--bubble:#493e76}}
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+    .path{font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace}
+    path,rect,line{stroke-linecap:round;stroke-linejoin:round}
+  </style>
+  <rect x="0" y="0" width="840" height="460" rx="17" fill="var(--bg)"/>
+
+  <g id="chatgpt" transform="translate(140 11) scale(0.9) matrix(1 .225 -.49 .79 -39 0)">
+    <rect x="2" y="4" width="112" height="72" rx="8" fill="var(--soft)" stroke="var(--line)" stroke-width="1.3"/>
+    <rect x="0" y="0" width="112" height="72" rx="8" fill="var(--sheet)" stroke="var(--line)" stroke-width="1.35"/>
+    <path d="M1 15L111 15" fill="none" stroke="var(--edge)" stroke-width="1.4"/>
+    <circle cx="10" cy="7.5" r="1.8" fill="var(--line)"/>
+    <circle cx="16" cy="7.5" r="1.8" fill="var(--line)"/>
+    <circle cx="22" cy="7.5" r="1.8" fill="var(--line)"/>
+    <rect x="38" y="22" width="64" height="13" rx="6" fill="var(--sky)"/>
+    <path d="M47 28.5H92" fill="none" stroke="var(--blue)" stroke-width="2.8"/>
+    <circle cx="15" cy="46" r="4.8" fill="var(--sea)"/>
+    <path d="M26 46H72M26 55H59" fill="none" stroke="var(--line)" stroke-width="3"/>
+    <path d="M83 51L88 56L99 43" fill="none" stroke="var(--sea)" stroke-width="3.3"/>
+  </g>
+  <text x="140" y="113" font-size="20" font-weight="650" fill="var(--ink)" text-anchor="middle">ChatGPT</text>
+  <path d="M110 124L110 154" fill="none" stroke="var(--blue)" stroke-width="2"/><path transform="translate(110 154) rotate(90)" d="M-5 -5L0 0L-5 5" fill="none" stroke="var(--blue)" stroke-width="2"/>
+  <text x="124" y="145" font-size="17" font-weight="550" fill="var(--blue)" text-anchor="start">Write</text>
+
+  <g id="edit" transform="translate(420 11) scale(0.9) matrix(1 .225 -.49 .79 -39 0)">
+    <rect x="6" y="5" width="104" height="73" rx="5" fill="var(--soft)" stroke="var(--line)" stroke-width="1.5"/>
+    <rect x="4" y="2" width="104" height="73" rx="5" fill="var(--sheet)" stroke="var(--line)" stroke-width="1.3"/>
+    <rect x="2" y="-1" width="104" height="73" rx="5" fill="var(--sheet)" stroke="var(--line)" stroke-width="1.4"/>
+    <path d="M0 9h10" fill="none" stroke="var(--line)" stroke-width="3.2"/>
+    <path d="M0 22h10" fill="none" stroke="var(--line)" stroke-width="3.2"/>
+    <path d="M0 35h10" fill="none" stroke="var(--line)" stroke-width="3.2"/>
+    <path d="M0 48h10" fill="none" stroke="var(--line)" stroke-width="3.2"/>
+    <path d="M0 61h10" fill="none" stroke="var(--line)" stroke-width="3.2"/>
+    <path d="M18 16H58" fill="none" stroke="var(--ink)" stroke-width="4"/>
+    <path d="M18 29H84M18 40H85M18 51H51" fill="none" stroke="var(--edge)" stroke-width="3"/>
+    <path d="M18 60H44" fill="none" stroke="var(--turquoise)" stroke-width="4"/>
+    <g transform="translate(55 54) rotate(-46)"><path d="M0 0L13 -6H75Q79 -6 79 -2V2Q79 6 75 6H13Z" fill="var(--pale)" stroke="var(--sea)" stroke-width="1.4"/><path d="M13 -6H66V6H13Z" fill="var(--sea)"/><path d="M0 0L6 -2V2Z" fill="var(--ink)"/><path d="M13 -1H65" fill="none" stroke="var(--turquoise)" stroke-width="2"/></g>
+  </g>
+  <text x="420" y="113" font-size="20" font-weight="650" fill="var(--ink)" text-anchor="middle">You</text>
+  <path d="M368 124L368 154" fill="none" stroke="var(--sea)" stroke-width="2"/><path transform="translate(368 154) rotate(90)" d="M-5 -5L0 0L-5 5" fill="none" stroke="var(--sea)" stroke-width="2"/><path transform="translate(368 124) rotate(270)" d="M-5 -5L0 0L-5 5" fill="none" stroke="var(--sea)" stroke-width="2"/>
+  <text x="382" y="145" font-size="17" font-weight="550" fill="var(--sea)" text-anchor="start">Read &amp; edit</text>
+
+  <g id="muse" transform="translate(700 11) scale(0.9) matrix(1 .225 -.49 .79 -39 0)">
+    <rect x="2" y="4" width="112" height="72" rx="8" fill="var(--bubble)" stroke="var(--purpleLine)" stroke-width="1.3"/>
+    <rect x="0" y="0" width="112" height="72" rx="8" fill="var(--night)" stroke="var(--purpleLine)" stroke-width="1.35"/>
+    <path d="M1 15L111 15" fill="none" stroke="var(--bubble)" stroke-width="1.4"/>
+    <circle cx="10" cy="7.5" r="1.8" fill="var(--purpleLine)"/>
+    <circle cx="16" cy="7.5" r="1.8" fill="var(--purpleLine)"/>
+    <circle cx="22" cy="7.5" r="1.8" fill="var(--purpleLine)"/>
+    <rect x="38" y="22" width="64" height="13" rx="6" fill="var(--bubble)"/>
+    <path d="M47 28.5H92" fill="none" stroke="var(--smoke)" stroke-width="2.8"/>
+    <circle cx="15" cy="46" r="4.8" fill="var(--purpleLine)"/>
+    <path d="M26 46H72M26 55H59" fill="none" stroke="var(--smoke)" stroke-width="3"/>
+    <path d="M77 56H92M77 47H85" fill="none" stroke="var(--turquoise)" stroke-width="3"/>
+  </g>
+  <text x="700" y="113" font-size="20" font-weight="650" fill="var(--ink)" text-anchor="middle">Muse</text>
+  <path d="M670 154L670 124" fill="none" stroke="var(--purple)" stroke-width="2"/><path transform="translate(670 124) rotate(-90)" d="M-5 -5L0 0L-5 5" fill="none" stroke="var(--purple)" stroke-width="2"/>
+  <text x="684" y="145" font-size="17" font-weight="550" fill="var(--purple)" text-anchor="start">Read</text>
+
+  <g id="private-folder">
+    <rect x="20" y="162" width="800" height="278" rx="12" fill="var(--sheet)" stroke="var(--edge)" stroke-width="1.1"/>
+    <path d="M20 210V174q0 -12 12 -12h776q12 0 12 12v36Z" fill="var(--header)"/>
+    <g transform="translate(42 176)"><path d="M0 4Q0 1 3 1H10L14 5H24Q27 5 27 8V17Q27 20 24 20H3Q0 20 0 17Z" fill="var(--turquoise)"/><path d="M1 8H26" fill="none" stroke="var(--header)" stroke-width="1.5"/></g>
+    <text x="78" y="193" font-size="20" font-weight="600" fill="var(--white)" text-anchor="start">Your private library</text>
+    <text x="798" y="192" font-size="16" font-weight="400" fill="var(--smoke)" text-anchor="end">Local folder  /  Private GitHub repo  /  NAS</text>
+    <text x="42" y="239" font-size="17.5" font-weight="600" fill="var(--ink)" text-anchor="start">Rules</text>
+    <text x="136" y="238.8" font-size="16.5" font-weight="500" fill="var(--blue)" text-anchor="start" class="path">AGENTS.md · rules/</text>
+    <text x="411" y="239" font-size="17" font-weight="400" fill="var(--muted)" text-anchor="start">What to save and when to ask</text>
+    <path d="M42 256L798 256" fill="none" stroke="var(--fine)" stroke-width="1"/>
+    <text x="42" y="285" font-size="17.5" font-weight="600" fill="var(--ink)" text-anchor="start">Indexes</text>
+    <text x="136" y="284.8" font-size="16.5" font-weight="500" fill="var(--blue)" text-anchor="start" class="path">INDEX.md · indexes/</text>
+    <text x="411" y="285" font-size="17" font-weight="400" fill="var(--muted)" text-anchor="start">Where to look for a note</text>
+    <path d="M42 302L798 302" fill="none" stroke="var(--fine)" stroke-width="1"/>
+    <text x="42" y="331" font-size="17.5" font-weight="600" fill="var(--ink)" text-anchor="start">Records</text>
+    <text x="136" y="330.8" font-size="16.5" font-weight="500" fill="var(--blue)" text-anchor="start" class="path">events/</text>
+    <text x="411" y="331" font-size="17" font-weight="400" fill="var(--muted)" text-anchor="start">Your profile, experiences, decisions and tasks</text>
+    <path d="M42 348L798 348" fill="none" stroke="var(--fine)" stroke-width="1"/>
+    <text x="42" y="377" font-size="17.5" font-weight="600" fill="var(--ink)" text-anchor="start">Journal</text>
+    <text x="136" y="376.8" font-size="16.5" font-weight="500" fill="var(--blue)" text-anchor="start" class="path">journal/</text>
+    <text x="411" y="377" font-size="17" font-weight="400" fill="var(--muted)" text-anchor="start">Daily thoughts and feelings</text>
+    <path d="M42 394L798 394" fill="none" stroke="var(--fine)" stroke-width="1"/>
+    <text x="42" y="423" font-size="17.5" font-weight="600" fill="var(--ink)" text-anchor="start">Files</text>
+    <text x="136" y="422.8" font-size="16.5" font-weight="500" fill="var(--blue)" text-anchor="start" class="path">documents/</text>
+    <text x="411" y="423" font-size="17" font-weight="400" fill="var(--muted)" text-anchor="start">Original files kept in the library</text>
+  </g>
+</svg>

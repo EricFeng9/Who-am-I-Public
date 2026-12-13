@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="377" viewBox="0 0 390 377" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">How Muse finds your dinner plans</title>
+  <desc id="desc">Muse follows the Experiences link in INDEX.md, opens Dinner with friends and checks the dietary notes in events/dinner.md.</desc>
+  <style>
+    :root{--bg:#f3f6fa;--sheet:#ffffff;--edge:#cad6e6;--fine:#e3eaf3;--ink:#122442;--muted:#425777;--line:#6780a2;--soft:#e5edf7;--sea:#04766d;--pale:#d9f6ef;--blue:#2558b5;--sky:#e5efff;--purple:#7952c5;--lilac:#f1ebff;--sand:#fff0d7;--amber:#995210;--header:#132745;--white:#fff;--turquoise:#62dfc9;--smoke:#d7e4f7;--night:#242038;--purpleLine:#9b82df;--bubble:#45396f}
+    @media(prefers-color-scheme:dark){:root{--bg:#161d29;--sheet:#202b3b;--edge:#394a62;--fine:#344355;--ink:#f1f5fd;--muted:#c1cfe3;--line:#93abcc;--soft:#303f57;--sea:#73e6d3;--pale:#143f40;--blue:#a1c7ff;--sky:#223f6c;--purple:#c3a3ff;--lilac:#3f335e;--sand:#503d26;--amber:#ffd28f;--header:#0b1526;--white:#fff;--turquoise:#62dfc9;--smoke:#d7e4f7;--night:#29243e;--purpleLine:#bc9fff;--bubble:#493e76}}
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+    .path{font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace}
+    path,rect,line{stroke-linecap:round;stroke-linejoin:round}
+  </style>
+  <rect x="0" y="0" width="390" height="377" rx="17" fill="var(--bg)"/>
+
+  <g id="step-1" transform="translate(20 15)">
+    <path d="M0 0H333L350 17V87H0Z" fill="var(--sheet)" stroke="var(--edge)" stroke-width="1.3"/>
+    <path d="M333 0V17H350Z" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.3"/>
+    <text x="16" y="28" font-size="16" font-weight="600" fill="var(--ink)" text-anchor="start">Main index</text>
+    <text x="325" y="27" font-size="14.2" font-weight="500" fill="var(--muted)" text-anchor="end" class="path">INDEX.md</text>
+    <rect x="13" y="40" width="324" height="34" rx="6" fill="var(--sky)"/>
+    <text x="175" y="63" font-size="16" font-weight="600" fill="var(--blue)" text-anchor="middle">Experiences</text>
+    <path d="M129 67L221 67" fill="none" stroke="var(--blue)" stroke-width="1"/>
+  </g>
+  <path d="M195 110L195 137" fill="none" stroke="var(--blue)" stroke-width="2"/><path transform="translate(195 137) rotate(90)" d="M-5 -5L0 0L-5 5" fill="none" stroke="var(--blue)" stroke-width="2"/>
+
+  <g id="step-2" transform="translate(20 145)">
+    <path d="M0 0H333L350 17V87H0Z" fill="var(--sheet)" stroke="var(--edge)" stroke-width="1.3"/>
+    <path d="M333 0V17H350Z" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.3"/>
+    <text x="16" y="28" font-size="16" font-weight="600" fill="var(--ink)" text-anchor="start">Experiences</text>
+    <text x="325" y="27" font-size="14.2" font-weight="500" fill="var(--muted)" text-anchor="end" class="path">indexes/experiences.md</text>
+    <rect x="13" y="40" width="324" height="34" rx="6" fill="var(--sky)"/>
+    <text x="175" y="63" font-size="16" font-weight="600" fill="var(--blue)" text-anchor="middle">Dinner with friends</text>
+    <path d="M104 67L246 67" fill="none" stroke="var(--blue)" stroke-width="1"/>
+  </g>
+  <path d="M195 240L195 267" fill="none" stroke="var(--blue)" stroke-width="2"/><path transform="translate(195 267) rotate(90)" d="M-5 -5L0 0L-5 5" fill="none" stroke="var(--blue)" stroke-width="2"/>
+
+  <g id="step-3" transform="translate(20 275)">
+    <path d="M0 0H333L350 17V87H0Z" fill="var(--sheet)" stroke="var(--edge)" stroke-width="1.3"/>
+    <path d="M333 0V17H350Z" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.3"/>
+    <text x="16" y="28" font-size="16" font-weight="600" fill="var(--ink)" text-anchor="start">Dinner plans</text>
+    <text x="325" y="27" font-size="14.2" font-weight="500" fill="var(--muted)" text-anchor="end" class="path">events/dinner.md</text>
+    <rect x="13" y="40" width="155" height="34" rx="6" fill="var(--pale)"/>
+    <text x="90" y="63" font-size="16" font-weight="600" fill="var(--sea)" text-anchor="middle">1 vegetarian</text>
+    <rect x="182" y="40" width="155" height="34" rx="6" fill="var(--sand)"/>
+    <text x="260" y="63" font-size="16" font-weight="600" fill="var(--amber)" text-anchor="middle">1 avoids spice</text>
+  </g>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="460" viewBox="0 0 390 460" role="img" aria-labelledby="title desc" xml:lang="en">
+  <title id="title">Three links to one event record</title>
+  <desc id="desc">The moving plan, to-do list and journal all link to events/moving-truck.md. The booking request is awaiting confirmation.</desc>
+  <style>
+    :root{--bg:#f3f6fa;--sheet:#ffffff;--edge:#cad6e6;--fine:#e3eaf3;--ink:#122442;--muted:#425777;--line:#6780a2;--soft:#e5edf7;--sea:#04766d;--pale:#d9f6ef;--blue:#2558b5;--sky:#e5efff;--purple:#7952c5;--lilac:#f1ebff;--sand:#fff0d7;--amber:#995210;--header:#132745;--white:#fff;--turquoise:#62dfc9;--smoke:#d7e4f7;--night:#242038;--purpleLine:#9b82df;--bubble:#45396f}
+    @media(prefers-color-scheme:dark){:root{--bg:#161d29;--sheet:#202b3b;--edge:#394a62;--fine:#344355;--ink:#f1f5fd;--muted:#c1cfe3;--line:#93abcc;--soft:#303f57;--sea:#73e6d3;--pale:#143f40;--blue:#a1c7ff;--sky:#223f6c;--purple:#c3a3ff;--lilac:#3f335e;--sand:#503d26;--amber:#ffd28f;--header:#0b1526;--white:#fff;--turquoise:#62dfc9;--smoke:#d7e4f7;--night:#29243e;--purpleLine:#bc9fff;--bubble:#493e76}}
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+    .path{font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace}
+    path,rect,line{stroke-linecap:round;stroke-linejoin:round}
+  </style>
+  <rect x="0" y="0" width="390" height="460" rx="17" fill="var(--bg)"/>
+
+  <g id="references">
+    <rect x="18" y="12" width="354" height="132" rx="11" fill="var(--sheet)" stroke="var(--edge)" stroke-width="1"/>
+
+  <g id="link-0" transform="translate(18 12)">
+
+  <g id="symbol-0" transform="translate(13 14) scale(0.82)">
+    <path d="M0 4Q0 2 2 2H6L9 5H16Q18 5 18 7V14Q18 16 16 16H2Q0 16 0 14Z" fill="var(--lilac)" stroke="var(--purple)" stroke-width="1.5"/>
+    <path d="M1 8L17 8" fill="none" stroke="var(--purple)" stroke-width="1.35"/>
+  </g>
+    <text x="38" y="27" font-size="15.5" font-weight="550" fill="var(--ink)" text-anchor="start">Moving plan</text>
+    <text x="145" y="27" font-size="14" font-weight="400" fill="var(--muted)" text-anchor="start">Related tasks</text>
+    <rect x="239" y="8" width="104" height="28" rx="6" fill="var(--sky)"/>
+    <text x="291" y="27.8" font-size="15.5" font-weight="550" fill="var(--blue)" text-anchor="middle">Book movers</text>
+    <path d="M245 31.7L337 31.7" fill="none" stroke="var(--blue)" stroke-width="1"/>
+  </g>
+
+  <g id="link-1" transform="translate(18 56)">
+    <path d="M15 0L339 0" fill="none" stroke="var(--fine)" stroke-width="1"/>
+
+  <g id="symbol-1" transform="translate(13 14) scale(0.82)">
+    <rect x="1" y="1" width="16" height="16" rx="4" fill="var(--sky)" stroke="var(--blue)" stroke-width="1.6"/>
+  </g>
+    <text x="38" y="27" font-size="15.5" font-weight="550" fill="var(--ink)" text-anchor="start">To-do list</text>
+    <text x="145" y="27" font-size="14" font-weight="400" fill="var(--muted)" text-anchor="start">Still open</text>
+    <rect x="239" y="8" width="104" height="28" rx="6" fill="var(--sky)"/>
+    <text x="291" y="27.8" font-size="15.5" font-weight="550" fill="var(--blue)" text-anchor="middle">Book movers</text>
+    <path d="M245 31.7L337 31.7" fill="none" stroke="var(--blue)" stroke-width="1"/>
+  </g>
+
+  <g id="link-2" transform="translate(18 100)">
+    <path d="M15 0L339 0" fill="none" stroke="var(--fine)" stroke-width="1"/>
+
+  <g id="symbol-2" transform="translate(13 14) scale(0.82)">
+    <rect x="1" y="1" width="15" height="17" rx="2" fill="var(--pale)" stroke="var(--sea)" stroke-width="1.5"/>
+    <path d="M5 1V18 M9 6H13 M9 10H12" fill="none" stroke="var(--sea)" stroke-width="1.3"/>
+  </g>
+    <text x="38" y="27" font-size="15.5" font-weight="550" fill="var(--ink)" text-anchor="start">Journal</text>
+    <text x="145" y="27" font-size="14" font-weight="400" fill="var(--muted)" text-anchor="start">How I felt</text>
+    <rect x="239" y="8" width="104" height="28" rx="6" fill="var(--sky)"/>
+    <text x="291" y="27.8" font-size="15.5" font-weight="550" fill="var(--blue)" text-anchor="middle">Book movers</text>
+    <path d="M245 31.7L337 31.7" fill="none" stroke="var(--blue)" stroke-width="1"/>
+  </g>
+  </g>
+  <path d="M100 152L100 183" fill="none" stroke="var(--blue)" stroke-width="2"/><path transform="translate(100 183) rotate(90)" d="M-5 -5L0 0L-5 5" fill="none" stroke="var(--blue)" stroke-width="2"/>
+  <text x="117" y="173" font-size="14" font-weight="550" fill="var(--blue)" text-anchor="start">All link to the same record</text>
+
+  <g id="record" transform="translate(17 191)">
+    <path d="M0 0H339L356 17V251H0Z" fill="var(--sheet)" stroke="var(--edge)" stroke-width="1.2"/>
+    <path d="M339 0V17H356Z" fill="var(--soft)" stroke="var(--edge)" stroke-width="1.2"/>
+    <text x="19" y="27" font-size="17" font-weight="640" fill="var(--ink)" text-anchor="start">Event record</text>
+    <text x="331" y="26" font-size="13.6" font-weight="460" fill="var(--muted)" text-anchor="end" class="path">events/moving-truck.md</text>
+    <path d="M19 41L337 41" fill="none" stroke="var(--fine)" stroke-width="1"/>
+    <text x="19" y="66" font-size="15" font-weight="500" fill="var(--muted)" text-anchor="start" class="path">id</text>
+    <text x="102" y="66" font-size="15" font-weight="600" fill="var(--ink)" text-anchor="start" class="path">moving-truck</text>
+    <text x="337" y="66" font-size="14" font-weight="450" fill="var(--muted)" text-anchor="end">Stable ID</text>
+    <text x="19" y="95" font-size="15" font-weight="500" fill="var(--muted)" text-anchor="start" class="path">type</text>
+    <text x="102" y="95" font-size="15" font-weight="600" fill="var(--ink)" text-anchor="start" class="path">task</text>
+    <text x="337" y="95" font-size="14" font-weight="450" fill="var(--muted)" text-anchor="end">Type</text>
+    <rect x="13" y="105" width="330" height="26" rx="5" fill="var(--sand)"/>
+    <text x="19" y="124" font-size="15" font-weight="500" fill="var(--amber)" text-anchor="start" class="path">status</text>
+    <text x="102" y="124" font-size="15" font-weight="600" fill="var(--amber)" text-anchor="start" class="path">waiting</text>
+    <text x="337" y="124" font-size="14" font-weight="450" fill="var(--amber)" text-anchor="end">Status</text>
+    <path d="M19 144L337 144" fill="none" stroke="var(--fine)" stroke-width="1"/>
+    <text x="19" y="172" font-size="18" font-weight="650" fill="var(--ink)" text-anchor="start">Book movers</text>
+    <text x="19" y="201" font-size="14" font-weight="400" fill="var(--muted)" text-anchor="start">Dec 13</text>
+    <text x="78" y="201" font-size="15" font-weight="400" fill="var(--ink)" text-anchor="start">“Add booking movers to my list.”</text>
+    <text x="19" y="229" font-size="14" font-weight="400" fill="var(--muted)" text-anchor="start">Dec 14</text>
+    <text x="78" y="229" font-size="15" font-weight="400" fill="var(--ink)" text-anchor="start">“Still waiting for confirmation.”</text>
+  </g>
+</svg>
