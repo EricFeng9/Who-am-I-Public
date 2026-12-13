@@ -3,17 +3,19 @@
 </p>
 <h1 align="center">Who-am-I</h1>
 <p align="center"><a href="README.md">简体中文</a> · <strong>English</strong></p>
-<p align="center"><strong>Switch AI assistants without starting over.</strong></p>
+<p align="center"><strong>Switch personal agents without introducing yourself all over again.</strong></p>
 
-Who-am-I lets different AI assistants share a private library of notes about you. Your preferences, plans and progress stay in ordinary text files. **You decide where they live and which assistants can read or edit them.**
+A personal agent can help you more when it knows your preferences, your plans and what you’ve already done. **That context should be yours to keep.**
 
-Chat as usual. Your assistant saves the details worth remembering. When plans change, it updates [the original note](#event-records) so the next assistant can pick up where you left off.
+Who-am-I is a lightweight framework for building and maintaining your own personal context repository. Connect the agents you use to the same repository. As you chat, each one saves what’s worth remembering. Whatever agent you use next, it gets to know you through the same notes.
 
-[Quick start](#quick-start) · [Connect an existing library](#connect-an-existing-library) · [Supported assistants](#supported-assistants-and-features) · [Library design](#library-design) · [Privacy](#privacy-and-permissions) · [Upgrades](#upgrade-your-library) · [Help](#help)
+[Quick start](#quick-start) · [Connect an existing repository](#connect-an-existing-repository) · [Supported agents](#supported-agents-and-features) · [Library design](#library-design) · [Privacy](#privacy-and-permissions) · [Upgrades](#upgrade-your-library) · [Help](#help)
 
 ## Everyday examples
 
-### Pick up a conversation in another app
+<a name="pick-up-a-conversation-in-another-app"></a>
+
+### 1. Pick up a conversation in another app
 
 You tell ChatGPT that one of Saturday’s dinner guests is vegetarian and another avoids spicy food. In a new chat with Muse, you just ask, “What should I cook for my guests on Saturday?” Muse suggests a mild menu with two vegetarian dishes.
 
@@ -22,7 +24,9 @@ You tell ChatGPT that one of Saturday’s dinner guests is vegetarian and anothe
   <img alt="ChatGPT saves the guests’ dietary restrictions. Muse suggests mild dishes including tofu with mushrooms and garlic greens in a new chat." src="assets/demos/en/01-cross-ai-dinner.gif">
 </picture>
 
-### Keep a moving checklist up to date
+<a name="keep-a-moving-checklist-up-to-date"></a>
+
+### 2. Keep a moving checklist up to date
 
 ChatGPT puts three things on your moving checklist. A few days later, you tell Muse you bought boxes and canceled your internet service. Muse checks off both items on the same list. All that’s left is to book the movers.
 
@@ -31,7 +35,9 @@ ChatGPT puts three things on your moving checklist. A few days later, you tell M
   <img alt="ChatGPT starts a moving checklist. Muse checks off buying boxes and canceling internet service. Only booking the movers remains." src="assets/demos/en/02-progress-moving.gif">
 </picture>
 
-### Edit a note yourself
+<a name="edit-a-note-yourself"></a>
+
+### 3. Edit a note yourself
 
 You open the note about Mom’s birthday and change her gift from tea to sneakers. When you ask Muse for help writing the card, it mentions her daily walks in her new shoes. You never had to tell Muse what you bought.
 
@@ -44,49 +50,53 @@ You open the note about Mom’s birthday and change her gift from tea to sneaker
 
 ## Quick start
 
-There’s nothing to install. Send this message to [an assistant that can read and write files or GitHub repositories](#supported-assistants-and-features). If you already have a library, [connect it here](#connect-an-existing-library).
+Send this to [an agent that can read and write files or GitHub repositories](#supported-agents-and-features). If you already have a repository, [connect it here](#connect-an-existing-repository).
 
 ```text
-Use AGENTS.md in this template to set up my private
-Who-am-I library. Name it who-am-ai.
+Use AGENTS.md here to set up my personal context repository.
+Name it who-am-ai.
 https://github.com/EricFeng9/Who-am-I-Public
-First, tell me where it will live and what you’ll save.
-Wait for my approval. Once it’s ready, give me a message
-with the location for another assistant to use it read-only.
 ```
 
-Your assistant will suggest where to keep your notes, who can access them and what to save. Choose a location that works for you.
+Your agent will walk you through setup.
 
 - **On one computer**, ask it to create a separate folder on that computer.
-- **On your phone and computer**, use a **private** GitHub repository in your own account. Check that both assistants can access it. The public repository linked above holds the blank template.
-
-Once you’re happy with the plan, tell the assistant to go ahead. **Keep the message with your private library’s location.** You’ll use it to connect your next assistant.
-
-If your assistant can’t open the link, [use a local copy of the template](#start-with-a-local-copy-of-the-template). If it can’t create a repository, [create a private one yourself](#create-a-private-github-repository).
+- **On your phone and computer**, use a **private GitHub repository** in your account.
 
 ### Save your first note
 
-Try the dinner example, or use a plan of your own.
+Once you’re set up, chat as usual. Try making dinner plans with ChatGPT.
 
-> Remember this for Saturday. Four friends are coming over for dinner. One is vegetarian, and one avoids spicy food.
+> Four friends are coming over on Saturday. One is vegetarian and one doesn’t eat spicy food. I’ll get home at six. Can I get dinner on the table by seven?
 
-Wait for the assistant to tell you what it saved and where. Then open a different assistant.
+As ChatGPT helps you plan, it saves the guest count and dietary restrictions in your repository and tells you where. You don’t have to say “remember this” every time.
 
-### Connect an existing library
+<a name="connect-an-existing-library"></a>
 
-Give the new assistant access to **the same folder** or let it read your private GitHub repository. Send it the message you saved during setup. If you no longer have that message, share the location and say, “Use my existing Who-am-I library. Start with read-only access.”
+### Connect an existing repository
 
-Ask something the notes can help with. For the dinner example, leave out the dietary restrictions.
+Give your next agent the address of **your own repository**. If you keep it on your computer, open the same folder in the new agent.
 
-> What should I cook for my guests on Saturday?
+```text
+Connect to my existing Who-am-I repository.
+<your repository URL or folder path>
+```
 
-Then ask, “Which note did you use? Show me the original.” Check the note against the answer. Give the new assistant write access only if you want it to update your notes too.
+Once Muse is connected, try asking it about Saturday.
 
-## Supported assistants and features
+> How many people am I cooking for on Saturday? Anything I should keep in mind when I buy groceries?
 
-Both assistants need access to the **same up-to-date library**. Read access is enough to look things up. Saving changes requires write access.
+That’s five people including you, one vegetarian and one who avoids spicy food. You only told ChatGPT, and Muse has the details too.
 
-These are the results with the author’s accounts and settings. ✅ Available　⚙️ Requires setup　❌ Unavailable
+<a name="supported-assistants-and-features"></a>
+
+## Supported agents and features
+
+**Core features** work with file access alone. An agent that can read and write files can keep your profile up to date, record what’s happening in your life, write journal entries and manage your to-do list.
+
+**Optional features** depend on the agent. Ask it to put dinner on your calendar or remind you to shop after work. It can walk you through connecting the tools it needs, such as a calendar connector or an MCP server.
+
+Here’s what I’ve used with my accounts and settings. ✅ Available　⚙️ Requires setup　❌ Unavailable
 
 | Assistant | Read notes | Write notes | GitHub read/write | Calendar | Reminders | Cloud storage | Email |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -96,127 +106,106 @@ These are the results with the author’s accounts and settings. ✅ Available�
 | Antigravity | ✅ | ✅ | ⚙️ | ⚙️ | ⚙️ | ⚙️ | ⚙️ |
 | Gemini web (imported snapshot only) | ✅ | ✅ | ❌ | ⚙️ | ⚙️ | ⚙️ | ⚙️ |
 
-**Core features** work with file access alone. Your assistant can save updates, keep a journal, look up and correct notes, and manage a to-do list.
-
-**Optional features** such as syncing a calendar, sending reminders, storing files in the cloud or searching email require a tool you authorize. Some platforms use a connector or an MCP server. Your assistant can suggest one when you need it.
-
 ## Library design
 
-### Inside your private library
+<a name="inside-your-private-library"></a>
 
-Your assistant interprets the conversation, organizes your notes and looks things up. Who-am-I gives assistants a shared folder structure and rules for finding and updating the right note. The core features need no database or background service.
+### Your personal context repository
+
+You might spend half an hour planning dinner with ChatGPT. The context you need to share with Muse could fit in one short note.
+
+> Saturday dinner at home for five, including me. One guest is vegetarian and one avoids spicy food. Home at six, aiming to serve dinner at seven.
+
+**Your agent pulls the details together as you chat. Who-am-I gives agents a common folder structure and rules for reading and writing notes.** That’s how Muse knows where to find a note ChatGPT wrote and how to update it.
 
 <picture>
   <source media="(max-width: 680px)" srcset="assets/diagrams/en/small-architecture.svg">
   <img width="100%" src="assets/diagrams/en/architecture.svg" alt="ChatGPT writes, you read and edit, and Muse reads the same private library. It holds rules, indexes, event records, a journal and files.">
 </picture>
 
-An assistant starts with `AGENTS.md` to learn your instructions. It opens the relevant files in `rules/` for the task at hand. The notes are plain Markdown files you can open in any text editor.
+The repository is a private library of Markdown files. You can edit the notes in any text editor or let your agents maintain them. Each agent starts with `AGENTS.md` to learn your preferences and follows the instructions in `rules/` for the task at hand.
 
 ### Event records
 
-An **event record** is the original note that you and your assistants keep up to date about one thing. It can describe an experience, a decision, a project or a person.
+Today you ask ChatGPT to put “book movers” on your to-do list. Tomorrow you tell Muse you sent the request. The next day you tell ChatGPT the movers confirmed. That’s three conversations with two agents about one booking.
 
-Buying boxes, canceling internet service and booking movers can each be finished separately, so each gets its own record. Booking the movers may take several conversations. The request and the confirmation both go in the same record.
+**An event record is the single note your agents keep updating as that booking progresses.**
 
 <picture>
   <source media="(max-width: 680px)" srcset="assets/diagrams/en/small-meta-event.svg">
   <img width="100%" src="assets/diagrams/en/meta-event.svg" alt="The moving plan, to-do list and journal link to events/moving-truck.md. The task has ID moving-truck and status waiting until the movers confirm.">
 </picture>
 
-If your moving plan, to-do list and journal all say “waiting for confirmation,” it’s easy to miss one when the movers confirm. The next assistant might read the outdated copy. Linking all three to the original note lets you update the booking once.
+Your moving plan, to-do list and journal can all mention the booking. Each links to `events/moving-truck.md`. Tell any agent the movers confirmed, and it updates that one record. The next agent to open it sees the latest news.
 
-- **“Did the movers confirm?”** The assistant checks the latest entry in the event record.
-- **“How did I feel that day?”** It reads that day’s journal entry.
-- **“Where’s the booking screenshot?”** If you saved the file, the assistant can find the original through the record’s `attachments` field.
+Buying boxes, canceling internet service and booking movers can each be finished separately, so each gets its own record with a unique ID (`id`). The same approach works for experiences, decisions, projects and your personal profile.
 
-Each record is a Markdown file in `events/`. Its header includes a unique `id` and a `type`. The body keeps the sources, progress and outcome. This booking has the ID `moving-truck`. If you move again next year, the new booking gets a different ID even if the title is identical.
+<a name="tracking-a-task-to-completion"></a>
+
+### From a note to a task
+
+“I’m moving this month” goes in your notes. “Keep track of the booking for me” adds it to your to-do list. If your agent thinks something is worth following up on, it will ask you first.
+
+| What you tell your agent | Booking status | Where it appears |
+| --- | --- | --- |
+| Keep track of the booking for me. | `pending` | Todo |
+| I sent the request. I’m waiting to hear back. | `waiting` | Todo |
+| The movers confirmed. We’re booked. | `completed` | Done |
+
+Both Todo and Done link to the original record. When the movers confirm, the link moves to this year’s Done list. The full history stays in the note.
 
 ### Finding the original note
 
-Before saving the dinner plans, ChatGPT checks for an existing note by topic and date. It updates a match or creates a new record. It keeps the dietary restrictions with that dinner so a guest’s vegetarian diet doesn’t become your personal preference.
-
-When you ask Muse for a menu, it starts at `INDEX.md`, opens the experiences index and follows the “Dinner with friends” link to the original note.
+After a few years, your repository might hold thousands of notes. When you ask Muse what to cook on Saturday, it starts at `INDEX.md`, opens the experiences index and follows the “Dinner with friends” link to the plans ChatGPT saved.
 
 <picture>
   <source media="(max-width: 680px)" srcset="assets/diagrams/en/small-lookup.svg">
   <img width="100%" src="assets/diagrams/en/lookup.svg" alt="Muse follows INDEX.md to indexes/experiences.md and opens events/dinner.md to check the dinner guests’ dietary restrictions.">
 </picture>
 
-Indexes contain stable titles, keywords and links. Even if dinner moves to Sunday, the same link opens the updated note. Muse can find the details without reading years of journal entries.
-
-If the assistant already knows the path, it can open the note directly. If a search comes up empty, it tries a different keyword or date. If it still can’t verify the answer, it tells you what’s missing.
+Ask what’s left to do before the move and your agent checks your to-do list. Ask how you felt on moving day and it opens that day’s journal entry. **The index points to the right note. The note holds the details.**
 
 ### Manual edits and syncing
 
-Another assistant sees your edits the next time it reads the saved note. If your library lives on GitHub, sync local edits to your private repository first.
+If you decide to give Mom sneakers instead of tea, edit the birthday note yourself. Every agent connected to the repository sees the change the next time it reads that note.
 
-After you edit the birthday note, an assistant should answer “sneakers” when you ask about the current plan. If the note still mentions the original idea, it can also tell you that you first considered tea.
-
-**When edits overlap**, the assistant checks the latest copy before saving. If you changed the guest count and the assistant added dietary restrictions, it can keep both edits. If one edit moves dinner to Friday and another to Sunday, it should ask which date to keep.
-
-### Tracking a task to completion
-
-“I’m moving this month” can go in your notes. Your assistant adds a `status` to the relevant record and puts it on your to-do list only when you ask for follow-up or agree to it.
-
-For the moving example, **the booking is complete when the movers confirm**. Sending a request is an intermediate step.
-
-| What you say | Record status | Where it appears |
-| --- | --- | --- |
-| “Add booking the movers to my list.” | `pending` | To-do list |
-| “I sent the request. They haven’t confirmed.” | `waiting` | Still on the to-do list |
-| “The movers confirmed. We’re booked.” | `completed` | This year’s Done list |
-
-Todo and Done are indexes. A task appears in only one at a time. When you finish a task, the assistant moves its link from Todo to that year’s Done list. If the movers cancel and you ask the assistant to keep tracking it, the link goes back to Todo. The record keeps its ID and path.
-
-If you say “Stop tracking this,” the assistant ends follow-up (`terminated`) and keeps the history. Canceling the booking itself is a separate decision.
+Agents on one computer can share a folder. Across devices, sync your edits to the same private GitHub repository or network drive (NAS).
 
 ## Privacy and permissions
 
-**You keep the files.** You can move the whole library from your computer to a private repository or network drive (NAS). The notes use relative links, so keeping the folder structure intact preserves the links. Give your assistants the new location and check that they can open it.
+**You control the repository.** You can let ChatGPT and Muse both update your notes or give one of them read-only access. The platform behind each agent can process the information it reads.
 
-**You choose who can read and write.** For example, you can let ChatGPT take notes and give Muse read-only access. The platform you authorize may process what it reads. Grant each trusted assistant only the access it needs.
-
-**You decide what gets saved.** Once authorized, the assistant can record updates and journal entries as you chat. It tells you what it changed and where. It must ask before saving sensitive information or changing long-term preferences or behavior rules.
-
-To leave a conversation out of your library, say “Don’t save anything from this chat to Who-am-I.” The chat platform manages its own history separately.
-
-**You can customize the rules.** For example, “Always ask before adding a journal entry.” The assistant must show you the proposed change and where it applies, then wait for your approval.
+You can say “Keep this chat out of my repository” or “Always ask before writing a journal entry.” Your agent asks before saving sensitive information or changing long-term preferences or rules.
 
 <a name="check-for-updates-first"></a>
 <a name="approve-the-changes-you-reviewed"></a>
 
 ## Upgrade your library
 
-Send this to an assistant that can read and write your private library. If several assistants share the same library, you only need to upgrade it once.
+When a new version comes out, send this to any agent that can read and write your repository. You only need to upgrade a shared repository once.
 
 ```text
-Upgrade my private Who-am-I library to the latest version.
-Follow rules/upgrade.md in this repository.
+Upgrade my personal context repository to the latest version
+using rules/upgrade.md in this template.
 https://github.com/EricFeng9/Who-am-I-Public
-Keep my notes and custom rules. Show me what would change.
-Wait for my approval, then back up my library, apply the
-upgrade and tell me whether the checks passed.
 ```
+
+Your agent shows you what will change. Once you approve, it backs up and upgrades the repository, keeping your notes and custom rules.
 
 ## Help
 
-### Start with a local copy of the template
+<a name="make-your-library-available-in-future-chats"></a>
+<a name="set-and-turn-off-reminders"></a>
 
-If your assistant can’t open the public link, ask it to help you connect GitHub. For local use, [download the blank template](https://github.com/EricFeng9/Who-am-I-Public/archive/refs/heads/main.zip), unzip it and open that folder in your assistant. Replace the URL in the [setup message](#quick-start) with “the template folder I just opened” and send it again. Choose a separate private folder for your notes.
+| To do this | Try saying |
+| --- | --- |
+| Create your first profile | Draft a profile based on our past conversations and show it to me. |
+| Connect future chats | Help me set this up so new chats can find my Who-am-I repository automatically. |
+| Look back on the month | Look through this month’s journal. What’s been keeping me busy? |
+| Set a reminder | Remind me to buy groceries at 5 p.m. on Saturday. |
+| Cancel a reminder | I’ve done the shopping. Cancel the reminder. |
 
-### Create a private GitHub repository
+<a name="start-with-a-local-copy-of-the-template"></a>
+<a name="create-a-private-github-repository"></a>
 
-[Create a repository](https://github.com/new) in your own account and select **Private**. Send the address to your assistant. Ask it to verify that the repository is empty and the permissions match your choices before continuing.
-
-### Make your library available in future chats
-
-Some platforms can remember the library’s location. Ask, “Can you find this library in a new chat? Show me any settings you’d need to change first.” If the platform supports persistent instructions, review them before approving. Open a new chat without pasting the address. Ask about something only your notes contain and request the original note.
-
-### Set and turn off reminders
-
-Recording a time, tracking a task, syncing a calendar and sending a notification are separate choices. Your assistant can store a time in the record’s `schedule` field even without a calendar. Notifications after the chat ends require an authorized calendar or automation tool.
-
-If you say “Remind me at 9 tomorrow morning to check whether the movers confirmed,” the assistant checks for an existing reminder first. After setting one, it verifies the time and notification method with the tool and saves the calendar event ID (`calendar`) or automation ID (`automations`) in the booking note.
-
-If the movers confirm tonight, tell your assistant. It marks the task complete, checks for related reminders and turns them off. If it lacks permission to turn one off, it should tell you that the booking is confirmed but tomorrow’s reminder may still go off.
+[Download the blank template](https://github.com/EricFeng9/Who-am-I-Public/archive/refs/heads/main.zip) · [Create a private GitHub repository](https://github.com/new)
