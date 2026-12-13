@@ -40,6 +40,8 @@ You open the note about Mom’s birthday and change her gift from tea to sneaker
   <img alt="You change tea to sneakers in the birthday note. Muse mentions the new shoes in the card without needing a hint." src="assets/demos/en/03-edit-yourself-gift.gif">
 </picture>
 
+<p align="center">⭐ If you find Who-am-I useful, <a href="https://github.com/EricFeng9/Who-am-I-Public">give it a star on GitHub</a>.</p>
+
 ## Quick start
 
 There’s nothing to install. Send this message to [an assistant that can read and write files or GitHub repositories](#supported-assistants-and-features). If you already have a library, [connect it here](#connect-an-existing-library).
@@ -181,42 +183,21 @@ To leave a conversation out of your library, say “Don’t save anything from t
 
 **You can customize the rules.** For example, “Always ask before adding a journal entry.” The assistant must show you the proposed change and where it applies, then wait for your approval.
 
+<a name="check-for-updates-first"></a>
+<a name="approve-the-changes-you-reviewed"></a>
+
 ## Upgrade your library
 
-**Updates to the public template don’t automatically change your private library.** Keep using the library you have. Avoid copying a new template over your files. If only the README or examples changed, you can skip the upgrade.
-
-### Check for updates first
-
-Send this to an assistant that can already read your private library.
+Send this to an assistant that can read and write your private library. If several assistants share the same library, you only need to upgrade it once.
 
 ```text
-Check my private library using rules/upgrade.md in this template.
+Upgrade my private Who-am-I library to the latest version.
+Follow rules/upgrade.md in this repository.
 https://github.com/EricFeng9/Who-am-I-Public
-Show me my version and the available version. List the files
-and behavior that would change, and flag anything I need to decide.
-Only check. Don’t edit files or send private data to the public repo.
+Keep my notes and custom rules. Show me what would change.
+Wait for my approval, then back up my library, apply the
+upgrade and tell me whether the checks passed.
 ```
-
-The assistant reads your library’s `VERSION` file and compares it with the public version, release notes and relevant files. It checks `main` by default. You can specify a release instead. If it can’t verify the official version, it tells you why.
-
-- **Same version.** No reinstall is needed. If your library is newer, the assistant won’t automatically downgrade it.
-- **No version file.** The assistant lists differences individually and preserves anything you may have customized.
-- **New version available.** Review the proposed changes. For example, if a new rule allows automatic journal entries and you prefer to be asked first, tell the assistant to keep your rule.
-
-### Approve the changes you reviewed
-
-Review the target version, files and changes in behavior. If you agree, continue with an assistant that has write access and reply with this message.
-
-> Go ahead with the version and changes you just listed. Keep my notes and custom rules. If you find any new conflicts, stop and ask me first.
-
-The assistant backs up your library and merges the approved changes in a separate copy.
-
-- **Framework updates** usually affect `AGENTS.md`, the instructions in `rules/` and the main index `INDEX.md`.
-- **Your data and settings** stay in place, including your profile, journal, tasks, attachments, personal indexes, permissions, calendars and reminders. If records need to move, the assistant explains the migration and waits for your approval.
-
-Once all records and links pass verification, the assistant saves the changes and the new version number to your designated private library. It reads the result back and reports what changed and what it kept. If checks fail or only part of the upgrade was applied, it leaves the version number unchanged and lists what remains.
-
-**Upgrade a shared library once.** Each assistant picks up the new rules the next time it reads them from that library. If an assistant only has an imported copy, import the updated library again.
 
 ## Help
 
