@@ -220,9 +220,15 @@ System Prompt（系统提示词）是 AI 在对话开始前就收到的指令。
 
 如果笔记放在 GitHub，先按第 1 条授权 ChatGPT 访问你的私有仓库。接下来以 ChatGPT 网页版和桌面端为例。
 
-1. 点左下角的头像，打开 **Settings（设置）**。
-2. 选 **Personalization（个性化）**，在 **Custom instructions（自定义指令）** 下，点 **ChatGPT** 这一行右侧的 **Edit（编辑）**。如果提示启用，点「启用」。
-3. 把下面这段话粘贴到输入框里。如果已有其他指令，就在末尾另起一行。把 `<私人仓库地址或路径>` 换成你自己的私有仓库地址，再点右上角的 **Save（保存）**。
+**第一步**　点左下角的头像，在弹出的菜单里选 **Settings（设置）**。
+
+![ChatGPT 头像菜单，红框标出了 Profile 下方的 Settings。](assets/faq/chatgpt-settings-menu.png)
+
+**第二步**　点左侧的 **Personalization（个性化）**，在右侧找到 **Custom instructions（自定义指令）**。点 **ChatGPT** 这一行最右边的 **Edit（编辑）**。如果提示启用，点「启用」。
+
+![设置页左侧的 Personalization 和右侧 ChatGPT 这一行已用红框标出。Edit 在这一行的最右侧。](assets/faq/chatgpt-personalization.png)
+
+**第三步**　把下面这段话粘贴到页面顶部的大输入框里。如果已有其他指令，就在末尾另起一行。把 `<私人仓库地址或路径>` 换成你自己的私有仓库地址，再点右上角的 **Save（保存）**。
 
 ```text
 我的 Who-am-I 仓库在 <私人仓库地址或路径>。
@@ -230,6 +236,6 @@ System Prompt（系统提示词）是 AI 在对话开始前就收到的指令。
 在授权范围内维护记录，每次更新都告诉我。
 ```
 
-<img width="620" src="assets/faq/chatgpt-custom-instructions.png" alt="ChatGPT 设置图解。打开设置，在个性化里编辑 ChatGPT 的自定义指令，粘贴后点右上角的保存。">
+![ChatGPT 自定义指令编辑页，红框标出了 Nickname 上方的大输入框和右上角的 Save。](assets/faq/chatgpt-instructions-editor.png)
 
 想试试有没有生效，可以新开一个对话，不贴仓库地址，直接问一件之前记过的事，看看 ChatGPT 能不能找到那条笔记的原文。

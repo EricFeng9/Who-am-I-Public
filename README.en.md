@@ -221,9 +221,15 @@ A system prompt gives an AI instructions before a conversation starts. In ChatGP
 
 If you keep your notes on GitHub, follow step 1 above to give ChatGPT access to your private repository. Then open ChatGPT on the web or desktop.
 
-1. Click your profile picture in the bottom left and open **Settings**.
-2. Select **Personalization**. Under **Custom instructions**, click **Edit** next to **ChatGPT**. Enable custom instructions if prompted.
-3. Paste the text below into the box. If you already have instructions, add it on a new line at the end. Replace `<private repository URL or path>` with your private repository URL, then click **Save** in the top right.
+**Step 1.** Click your profile picture in the bottom left and select **Settings** from the menu.
+
+![The ChatGPT account menu with Settings highlighted just below Profile.](assets/faq/chatgpt-settings-menu.png)
+
+**Step 2.** Select **Personalization** on the left. Find **Custom instructions** on the right and click **Edit** at the end of the **ChatGPT** row. Enable custom instructions if prompted.
+
+![Settings with Personalization highlighted on the left and the ChatGPT row and its Edit button highlighted on the right.](assets/faq/chatgpt-personalization.png)
+
+**Step 3.** Paste the text below into the large box at the top of the page. If you already have instructions, add it on a new line at the end. Replace `<private repository URL or path>` with your private repository URL, then click **Save** in the top right.
 
 ```text
 My Who-am-I repository is at <private repository URL or path>.
@@ -231,6 +237,6 @@ For personal context, follow AGENTS.md and INDEX.md there to find the original n
 Update them within my permissions and tell me what changed.
 ```
 
-<img width="620" src="assets/faq/chatgpt-custom-instructions.png" alt="Open Settings, select Personalization, edit the ChatGPT entry under Custom instructions, paste the text and click Save in the top right.">
+![The ChatGPT custom instructions editor with the large box above Nickname and the Save button in the top right highlighted.](assets/faq/chatgpt-instructions-editor.png)
 
 To try it out, start a new chat without sharing the repository link. Ask about something you saved earlier and see if ChatGPT can find the original note.
