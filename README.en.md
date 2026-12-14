@@ -184,49 +184,27 @@ Your agent shows you what will change. Once you approve, it backs up and upgrade
 
 ## Q&A
 
-In ChatGPT, open **Plugins** in the sidebar and use **Search plugins** to find the service you want. Connect just the ones you need.
+In ChatGPT, open **Plugins** in the sidebar, search for the plugin you need, then follow the prompts to sign in and grant access.
 
 <picture>
   <source media="(max-width: 680px)" srcset="assets/faq/small-chatgpt-plugins.png">
   <img width="100%" src="assets/faq/chatgpt-plugins.png" alt="Plugins in the ChatGPT sidebar and three entries in the directory. 1 GitHub, 2 Gmail, 3 Google Calendar.">
 </picture>
 
-The first time, click **+** next to the plugin or **Install plugin** on its page. Select **Connect** when prompted, sign in and review the permissions. If you see **…** as shown above, open the plugin details to check which account is connected.
-
 **1. How do I connect GitHub?**
 
-Select **GitHub**. On the GitHub authorization page, select only your private repository. The default name is `who-am-ai`. If you haven’t created it yet, follow step 1 of Quick start, then select it in the plugin’s repository settings.
-
-Send this in ChatGPT. If you chose a different repository name, use it below.
-
-```text
-Read the VERSION file in my private GitHub repository who-am-ai.
-Tell me the version and include a link to the file.
-```
-
-Open the link and check the repository name and version. If this chat has read-only access, you can use Codex with write access to save new notes.
+Search for **GitHub** and connect your account. Then follow the steps in Quick start to create your personal context repository or connect an existing one.
 
 **2. How do I connect my email?**
 
-For Gmail, select **Gmail** and sign in with the Google account you use for email. For Outlook, select **Outlook Email**.
-
-Try finding a message you know you received. Replace “interview” with a word from its subject line.
-
-```text
-Find the latest email with “interview” in the subject.
-Tell me only the sender and date.
-```
+Connect **Gmail** or **Outlook Email**, depending on which you use. You can then ask your agent to find messages, summarize important details and follow up on what needs your attention.
 
 **3. How do I connect my calendar?**
 
-Select **Google Calendar** and sign in with the Google account you use on your phone. In a chat that already has access to Who-am-I, choose where you want new events to go.
+Connect the plugin for the calendar app you normally use. For example, if you use Google Calendar, connect **Google Calendar** and tell your agent what you want.
 
 ```text
-List the Google calendars I can add events to.
-Let me choose one as my main calendar for Who-am-I.
-Only sync plans I explicitly ask you to add to my calendar.
+Use Google Calendar as my main calendar and keep my schedule there.
 ```
 
-Once you’ve confirmed your choice, try a real event. For example, “Add tomorrow’s lab meeting to my calendar from 3 to 4 pm.” Open your phone’s calendar and check that the meeting appears at the right time.
-
-**On Android**, you can use the Google Calendar app. If the event is missing, check that you’re using the same account, then tap **☰** at the top left and check the box next to the calendar you chose.
+Once you confirm which events to sync, your agent will add them to your main calendar. Other agents connected to the same Who-am-I repository will use your choice too.
