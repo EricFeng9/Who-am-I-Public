@@ -8,6 +8,7 @@
 你有哪些偏好、最近在忙什么、手头的事办到了哪一步，都是 Personal Agent 理解你时用得上的背景。**这份个人上下文，应该由你自己保管。**
 
 本框架可以让你用最低的成本搭建并维护自己的个人上下文仓库，让不同的 Agent 共用一份个人上下文。搭建并接入本框架到任意一个Agent后，其会在聊天过程中把值得记住的事整理成笔记，把针对你的个人记忆写入到同一个上下文仓库中，让不同的Agent都认识同一个你。
+<p align="center">⭐ 如果 Who-am-I 对你有帮助，欢迎给这个项目点个 <strong>Star</strong>。</p>
 
 ## 日常使用
 
@@ -38,7 +39,7 @@
   <img alt="你把笔记里的茶叶改成了轻便运动鞋。新对话里，Agent 在贺卡中写到了穿新鞋散步。" src="assets/demos/zh/03-edit-yourself-gift.gif">
 </picture>
 
-<p align="center">⭐ 如果 Who-am-I 对你有帮助，欢迎给这个项目点个 <strong>Star</strong>。</p>
+
 
 ## 快速开始
 
