@@ -84,15 +84,17 @@ Start a new chat or switch to another agent connected to the same repository. As
 
 **Optional features** depend on the agent. Ask it to put dinner on your calendar or remind you to shop after work. It can walk you through connecting the tools it needs, such as a calendar connector or an MCP server.
 
-Here’s what I’ve used with my accounts and settings. ✅ Available　⚙️ Requires setup　❌ Unavailable
+Here are the agents I’ve tried.
 
-| Assistant | Read notes | Write notes | GitHub read/write | Calendar | Reminders | Cloud storage | Email |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| ChatGPT web | ✅ | ✅ | ⚙️ | ⚙️ | ⚙️ | ⚙️ | ⚙️ |
-| Muse | ✅ | ✅ | ⚙️ | ⚙️ | ⚙️ | ⚙️ | ⚙️ |
-| ChatGPT (Codex) desktop | ✅ | ✅ | ⚙️ | ⚙️ | ⚙️ | ⚙️ | ⚙️ |
-| Antigravity | ✅ | ✅ | ⚙️ | ⚙️ | ⚙️ | ⚙️ | ⚙️ |
-| Gemini web (imported snapshot only) | ✅ | ✅ | ❌ | ⚙️ | ⚙️ | ⚙️ | ⚙️ |
+✅ I recommend it　- I don’t recommend it　⚙️ Requires setup　❌ Unavailable
+
+| Assistant | Availability | GitHub read/write | Calendar | Reminders | Cloud storage | Email |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| ChatGPT web | ✅ | ⚙️ | ⚙️ | ⚙️ | ⚙️ | ⚙️ |
+| Muse | ✅ | ⚙️ | ⚙️ | ⚙️ | ⚙️ | ⚙️ |
+| ChatGPT (Codex) desktop | ✅ | ⚙️ | ⚙️ | ⚙️ | ⚙️ | ⚙️ |
+| Antigravity | ✅ | ⚙️ | ⚙️ | ⚙️ | ⚙️ | ⚙️ |
+| Gemini web (imported snapshot only) | - | ❌ | ⚙️ | ⚙️ | ⚙️ | ⚙️ |
 
 ## Library design
 
