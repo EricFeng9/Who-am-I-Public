@@ -50,25 +50,28 @@ You open the note about Mom’s birthday and change her gift from tea to sneaker
 
 ## Quick start
 
-To get started, send this message to [an agent that can read and write files or GitHub repositories](#supported-agents-and-features). If you already have a repository, [connect it here](#connect-an-existing-repository).
+You only need to create one repository. If you already have one, [start at step 2](#2-connect-your-agent).
+
+### 1. Set up your repository
+
+Send this message to [an agent that can read and write files or GitHub repositories](#supported-agents-and-features).
 
 ```text
 Use AGENTS.md here to set up my personal context repository.
 Name it who-am-ai.
 https://github.com/EricFeng9/Who-am-I-Public
-Then help me save instructions so new chats can find it.
 ```
 
-Your agent will walk you through setup.
-
-- **On one computer**, ask it to create a separate folder on that computer.
-- **On your phone and computer**, use a **private GitHub repository** in your account.
+If you use both your phone and computer, choose a **private GitHub repository** in your account. For one computer, a local folder works well. Your agent will give you the repository URL or folder path once it’s ready.
 
 <a name="connect-an-existing-library"></a>
+<a name="connect-an-existing-repository"></a>
 
-### Connect an existing repository
+### 2. Connect your agent
 
-To use another agent, fill in your own repository address and send it this message.
+**If this agent just created the repository**, follow its prompts to finish setup.
+
+**To connect a new agent**, fill in your own repository address below and send it this message.
 
 ```text
 Follow AGENTS.md in my existing Who-am-I repository to connect it.
@@ -77,30 +80,21 @@ Help me save instructions so new chats can find it.
 ```
 
 <a name="make-your-library-available-in-future-chats"></a>
+<a name="help-new-chats-find-your-repository"></a>
 
-### Help new chats find your repository
-
-After creating or connecting your repository, the agent fills in the private repository address in this one-line instruction.
+Your agent will ask whether new chats should find the repository automatically. With your approval, it can add the following line to your **custom instructions, system prompt or workspace rules**. If you need to add it yourself, the agent will fill in your repository address and show you where to paste it.
 
 ```text
 My Who-am-I repository is at <private repository URL or path>. For personal context, follow AGENTS.md and INDEX.md there to find the original notes. Update them within my permissions and tell me what changed.
 ```
 
-Depending on the app, this goes in **custom instructions, the system prompt or workspace rules**. Your agent can add the line with your approval or show you exactly where to paste it.
+<a name="save-your-first-note"></a>
 
-### Save your first note
+### 3. Save your first note
 
-Chat with your agent as usual.
+Tell your agent something you’d like it to remember. It will tell you what it saved and where.
 
-> Four friends are coming over on Saturday. One is vegetarian and one doesn’t eat spicy food. I’ll get home at six. Can I get dinner on the table by seven?
-
-While helping you plan, your agent saves the guest count and dietary restrictions and tells you where.
-
-**Start a new chat** and ask this without pasting the repository address.
-
-> How many people am I cooking for on Saturday? Anything I should keep in mind when I buy groceries?
-
-That’s five people including you, one vegetarian and one who avoids spicy food. Another agent connected to the same repository can pick up the conversation too.
+Start a new chat or switch to another agent connected to the same repository. Ask about what you shared and see if it can pick up where you left off.
 
 <a name="supported-assistants-and-features"></a>
 
