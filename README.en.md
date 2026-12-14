@@ -56,7 +56,7 @@ We recommend using your own **private GitHub repository** so different devices a
 
 ### 2. Connect your agent
 
-**If this agent just created the repository**, follow its prompts to finish setup.
+**If this agent just created the repository**, follow its prompts to finish setup. If it hasn’t given you the text to paste, ask in the same chat, “Can you send me my Who-am-I system prompt with my repository address filled in?”
 
 **To connect a new agent**, fill in your own repository address below and send it this message.
 
@@ -66,13 +66,15 @@ Follow AGENTS.md in my existing Who-am-I repository to connect it.
 Help me save instructions so new chats can find it.
 ```
 
-To let new chats find your repository, follow your agent’s instructions to add this line to your **custom instructions, system prompt or workspace rules**. If the agent can add it for you, it will ask first. If you paste it yourself, replace the placeholder with your repository URL or folder path.
+Your agent will show you where to add the prompt to your **custom instructions, system prompt or workspace rules** so new chats can find your repository. If it can add the prompt for you, it will ask first.
+
+If you’re adding it yourself, copy the prompt your agent filled in. You can also use the template below and replace `<private repository URL or path>` with your own repository URL or folder path.
 
 ```text
 My Who-am-I repository is at <private repository URL or path>. For personal context, follow AGENTS.md and INDEX.md there to find the original notes. Update them within my permissions and tell me what changed.
 ```
 
-For ChatGPT, see the [illustrated guide to custom instructions](#chatgpt-instructions).
+For ChatGPT, see [how to get your prompt and add it to custom instructions](#chatgpt-instructions).
 
 ### 3. Save your first note
 
@@ -215,27 +217,29 @@ Once you confirm which events to sync, your agent will add them to your main cal
 
 <a name="chatgpt-instructions"></a>
 
-**4. How do I get ChatGPT to follow my Who-am-I rules in every new chat?**
+**4. How do I get my Who-am-I system prompt and add it to ChatGPT?**
 
 A system prompt gives an AI instructions before a conversation starts. In ChatGPT, you can use **custom instructions** to tell it where to find your notes and how to read and update them. That way, you won’t need to paste the repository link into every new chat.
 
-If you keep your notes on GitHub, follow step 1 above to give ChatGPT access to your private repository. Then open ChatGPT on the web or desktop.
+**Step 1.** Go back to the chat where you created your repository. If the agent hasn’t already given you the prompt, ask for it there.
 
-**Step 1.** Click your profile picture in the bottom left and select **Settings** from the menu.
+```text
+Can you send me my Who-am-I system prompt with my repository address filled in?
+```
+
+Find the paragraph that starts with “My Who-am-I repository is at…” in the reply. In this example, the highlighted button copies just that paragraph.
+
+![English translation of the chat showing the prompt with the private repository address filled in and the copy button highlighted in the top right of the card.](assets/faq/chatgpt-get-prompt-en.png)
+
+**Step 2.** Open ChatGPT on the web or desktop. If you use GitHub, follow Q&A 1 above to give ChatGPT access to your private repository. Click your profile picture in the bottom left and select **Settings** from the menu.
 
 ![The ChatGPT account menu with Settings highlighted just below Profile.](assets/faq/chatgpt-settings-menu.png)
 
-**Step 2.** Select **Personalization** on the left. Find **Custom instructions** on the right and click **Edit** at the end of the **ChatGPT** row. Enable custom instructions if prompted.
+**Step 3.** Select **Personalization** on the left. Find **Custom instructions** on the right and click **Edit** at the end of the **ChatGPT** row. Enable custom instructions if prompted.
 
 ![Settings with Personalization highlighted on the left and the ChatGPT row and its Edit button highlighted on the right.](assets/faq/chatgpt-personalization.png)
 
-**Step 3.** Paste the text below into the large box at the top of the page. If you already have instructions, add it on a new line at the end. Replace `<private repository URL or path>` with your private repository URL, then click **Save** in the top right.
-
-```text
-My Who-am-I repository is at <private repository URL or path>.
-For personal context, follow AGENTS.md and INDEX.md there to find the original notes.
-Update them within my permissions and tell me what changed.
-```
+**Step 4.** Paste the prompt you copied into the large box at the top of the page. If you already have instructions, add it on a new line at the end. Click **Save** in the top right.
 
 ![The ChatGPT custom instructions editor with the large box above Nickname and the Save button in the top right highlighted.](assets/faq/chatgpt-instructions-editor.png)
 

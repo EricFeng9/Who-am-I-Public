@@ -56,7 +56,7 @@ https://github.com/EricFeng9/Who-am-I-Public
 
 ### 2、接入 Agent
 
-**刚建好仓库**，跟着当前 Agent 的提示继续设置就行。
+**刚建好仓库**，跟着 Agent 的提示继续设置就行。如果还没拿到提示词，可以在刚才的对话里说「把我的 Who-am-I 系统提示词发给我，帮我填好仓库地址」。
 
 **换一个 Agent**，在下面填上你自己的仓库地址或文件夹路径，再把这段话发给它。
 
@@ -66,13 +66,15 @@ https://github.com/EricFeng9/Who-am-I-Public
 请引导我设置长期指令，让新对话也能自动找到这个仓库。
 ```
 
-Agent 会引导你把下面这行加到**自定义指令、System Prompt 或工作区规则**里，让新对话也能找到仓库。它能帮你填时，会先征得你的同意。手动添加时，把 `<私人仓库地址或路径>` 换成自己的地址或路径。
+Agent 会引导你把提示词加到**自定义指令、System Prompt 或工作区规则**里，让新对话也能找到仓库。它能帮你填时，会先征得你的同意。
+
+手动添加时，直接复制 Agent 填好地址的那段话就行。你也可以用下面的模板，把 `<私人仓库地址或路径>` 换成自己的地址或路径。
 
 ```text
 我的 Who-am-I 仓库在 <私人仓库地址或路径>。涉及我的个人情况时，按库内 AGENTS.md 和 INDEX.md 查阅原文，在授权范围内维护记录，每次更新都告诉我。
 ```
 
-用 ChatGPT 的话，可以照着[文末的图解添加自定义指令](#chatgpt-instructions)。
+用 ChatGPT 的话，可以看[获取提示词和添加自定义指令的图解](#chatgpt-instructions)。
 
 ### 3、尝试记录第一件事
 
@@ -214,27 +216,29 @@ Agent 会先告诉你有哪些改动，你确认后它会完成备份和升级�
 
 <a name="chatgpt-instructions"></a>
 
-**4. 怎么让 ChatGPT 每次开新对话都按 Who-am-I 的规则做事？**
+**4. 建好仓库后，怎么获取 Who-am-I 的 System Prompt 并添加到 ChatGPT？**
 
 System Prompt（系统提示词）是 AI 在对话开始前就收到的指令。在 ChatGPT 里，你可以把自己的要求写进**自定义指令**，告诉它去哪儿找你的笔记、怎么读写。这样就不用每次开新对话都重发仓库地址了。
 
-如果笔记放在 GitHub，先按第 1 条授权 ChatGPT 访问你的私有仓库。接下来以 ChatGPT 网页版和桌面端为例。
+**第一步**　回到建仓库的那段对话里。如果 Agent 还没发给你提示词，直接问它。
 
-**第一步**　点左下角的头像，在弹出的菜单里选 **Settings（设置）**。
+```text
+把我的 Who-am-I 系统提示词发给我，帮我填好仓库地址。
+```
+
+只需复制回复里以「我的 Who-am-I 仓库在……」开头的那段话。下图中，点卡片右上角红框里的按钮就能复制。
+
+![向建库的 Agent 索要 Who-am-I 提示词。回复中的卡片已填好私人仓库地址，红框标出了卡片右上角的复制按钮。](assets/faq/chatgpt-get-prompt.png)
+
+**第二步**　打开 ChatGPT 网页版或桌面端。如果仓库放在 GitHub，先按上面第 1 条授权 ChatGPT 访问它。点左下角的头像，在弹出的菜单里选 **Settings（设置）**。
 
 ![ChatGPT 头像菜单，红框标出了 Profile 下方的 Settings。](assets/faq/chatgpt-settings-menu.png)
 
-**第二步**　点左侧的 **Personalization（个性化）**，在右侧找到 **Custom instructions（自定义指令）**。点 **ChatGPT** 这一行最右边的 **Edit（编辑）**。如果提示启用，点「启用」。
+**第三步**　点左侧的 **Personalization（个性化）**，在右侧找到 **Custom instructions（自定义指令）**。点 **ChatGPT** 这一行最右边的 **Edit（编辑）**。如果提示启用，点「启用」。
 
 ![设置页左侧的 Personalization 和右侧 ChatGPT 这一行已用红框标出。Edit 在这一行的最右侧。](assets/faq/chatgpt-personalization.png)
 
-**第三步**　把下面这段话粘贴到页面顶部的大输入框里。如果已有其他指令，就在末尾另起一行。把 `<私人仓库地址或路径>` 换成你自己的私有仓库地址，再点右上角的 **Save（保存）**。
-
-```text
-我的 Who-am-I 仓库在 <私人仓库地址或路径>。
-涉及我的个人情况时，按库内 AGENTS.md 和 INDEX.md 查阅原文，
-在授权范围内维护记录，每次更新都告诉我。
-```
+**第四步**　把刚才复制的提示词粘贴到页面顶部的大输入框里。如果已有其他指令，就在末尾另起一行。点右上角的 **Save（保存）**。
 
 ![ChatGPT 自定义指令编辑页，红框标出了 Nickname 上方的大输入框和右上角的 Save。](assets/faq/chatgpt-instructions-editor.png)
 
