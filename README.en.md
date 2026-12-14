@@ -72,6 +72,8 @@ To let new chats find your repository, follow your agent’s instructions to add
 My Who-am-I repository is at <private repository URL or path>. For personal context, follow AGENTS.md and INDEX.md there to find the original notes. Update them within my permissions and tell me what changed.
 ```
 
+For ChatGPT, see the [illustrated guide to custom instructions](#chatgpt-instructions).
+
 ### 3. Save your first note
 
 Tell your agent something you’d like it to remember. It will tell you what it saved and where.
@@ -210,3 +212,25 @@ Use Google Calendar as my main calendar and keep my schedule there.
 ```
 
 Once you confirm which events to sync, your agent will add them to your main calendar. Other agents connected to the same Who-am-I repository will use your choice too.
+
+<a name="chatgpt-instructions"></a>
+
+**4. How do I get ChatGPT to follow my Who-am-I rules in every new chat?**
+
+A system prompt gives an AI instructions before a conversation starts. In ChatGPT, you can use **custom instructions** to tell it where to find your notes and how to read and update them. That way, you won’t need to paste the repository link into every new chat.
+
+If you keep your notes on GitHub, follow step 1 above to give ChatGPT access to your private repository. Then open ChatGPT on the web or desktop.
+
+1. Click your profile picture in the bottom left and open **Settings**.
+2. Select **Personalization**. Under **Custom instructions**, click **Edit** next to **ChatGPT**. Enable custom instructions if prompted.
+3. Paste the text below into the box. If you already have instructions, add it on a new line at the end. Replace `<private repository URL or path>` with your private repository URL, then click **Save** in the top right.
+
+```text
+My Who-am-I repository is at <private repository URL or path>.
+For personal context, follow AGENTS.md and INDEX.md there to find the original notes.
+Update them within my permissions and tell me what changed.
+```
+
+<img width="620" src="assets/faq/chatgpt-custom-instructions.png" alt="Open Settings, select Personalization, edit the ChatGPT entry under Custom instructions, paste the text and click Save in the top right.">
+
+To try it out, start a new chat without sharing the repository link. Ask about something you saved earlier and see if ChatGPT can find the original note.
