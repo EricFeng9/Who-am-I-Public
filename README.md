@@ -48,11 +48,11 @@
 把下面这段话发给能读写文件或 GitHub 仓库的 Agent。
 
 ```text
-请按这里的 AGENTS.md 帮我建好我的个人上下文仓库，叫 who-am-ai。
-https://github.com/EricFeng9/Who-am-I-Public
+请按这里的 AGENTS.md 帮我建好个人上下文仓库，叫 whoami-private。
+https://github.com/EricFeng9/whoami
 ```
 
-推荐创建一个自己的 GitHub **私有仓库** 来作为个人上下文仓库，方便跨设备、跨 Agent 访问。建好后，Agent 会把仓库地址或文件夹路径发给你。
+建议建在你自己的 GitHub 账号下，设为**私有仓库**，方便跨设备、跨 Agent 访问。建好后，Agent 会把仓库地址或文件夹路径发给你。
 
 ### 2、接入 Agent
 
@@ -173,7 +173,7 @@ Todo 和 Done 里放的都是指向元事件的链接。事情办完了，链接
 
 ```text
 请按这里的 rules/upgrade.md 把我的个人上下文仓库升级到最新版。
-https://github.com/EricFeng9/Who-am-I-Public
+https://github.com/EricFeng9/whoami
 ```
 
 Agent 会先告诉你有哪些改动，你确认后它会完成备份和升级，保留你的个人记录和自定义规则。

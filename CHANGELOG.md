@@ -2,6 +2,11 @@
 
 供 Agent 按[升级规则](rules/upgrade.md)比对 [VERSION](VERSION) 与公开模板。下列路径指向各版本涉及的规则和入口。
 
+## 0.1.0-beta.6
+
+- [公开模板](https://github.com/EricFeng9/whoami)改名为 `whoami`。中英文快速开始、[初始化](rules/onboarding.md)和[检查更新](rules/upgrade.md)统一使用新地址。
+- 新建 GitHub 私有仓库时默认建议使用 `whoami-private`。已有仓库继续使用原来的名称和位置，升级不要求改名、搬移记录或重新授权。
+
 ## 0.1.0-beta.5
 
 - [操作规范](AGENTS.md)逐份列出 `rules/` 文件的必读条件。操作前读完所有适用规范，发现新材料或工具限制时补读，完成后逐项核验。

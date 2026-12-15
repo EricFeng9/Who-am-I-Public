@@ -48,8 +48,8 @@ Send this message to an agent that can read and write files or GitHub repositori
 
 ```text
 Use AGENTS.md here to set up my personal context repository.
-Name it who-am-ai.
-https://github.com/EricFeng9/Who-am-I-Public
+Name my private repository whoami-private.
+https://github.com/EricFeng9/whoami
 ```
 
 We recommend using your own **private GitHub repository** so different devices and agents can access the same notes. Your agent will give you the repository URL or folder path once it’s ready.
@@ -174,7 +174,7 @@ When a new version comes out, send this to any agent that can read and write you
 ```text
 Upgrade my personal context repository to the latest version
 using rules/upgrade.md in this template.
-https://github.com/EricFeng9/Who-am-I-Public
+https://github.com/EricFeng9/whoami
 ```
 
 Your agent shows you what will change. Once you approve, it backs up and upgrades the repository, keeping your notes and custom rules.
